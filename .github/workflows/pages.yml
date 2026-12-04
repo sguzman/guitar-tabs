@@ -24,6 +24,7 @@ jobs:
           node scripts/test-timing.mjs
           node scripts/test-specimen-alignment.mjs
           node scripts/test-kirby-candidate.mjs
+          node scripts/test-hand-guide.mjs
       - name: Compile catalog
         run: node scripts/build-catalog.mjs
       - uses: actions/configure-pages@v5

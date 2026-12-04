@@ -1,0 +1,9 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {planSection,describeNote} from "../assets/js/hand-guide.js";
+const json=p=>JSON.parse(readFileSync(new URL("../"+p,import.meta.url),"utf8"));
+let count=0,shifts=0,adjusted=0,concurrent=0;
+for(const slug of json("data/manifest.json").slugs){const s=json("data/songs/"+slug+".json");for(const section of s.sections){const plan=planSection(section,s.arrangement);let n=0;section.measures.forEach((m,mi)=>m.events.forEach((e,ei)=>{if(e.type!=="note")return;n++;count++;const g=plan.get(mi+":"+ei);assert.ok(g);assert.equal(g.position,e.position);assert.equal(g.anchor,Boolean(e.anchor));assert.equal(g.duration,e.duration);if(e.fret===0){assert.equal(g.finger,0);assert.equal(g.base,null);assert.equal(g.shift,false);}else{assert.equal(g.base+g.finger-1,e.fret);assert.ok(g.finger>=1&&g.finger<=(s.arrangement.pinkyRequired===true?4:3));}assert.ok(g.pluck===null||["p","i","m"].includes(g.pluck));assert.ok(describeNote(e,g,s.musical.unitsPerQuarter).left);if(g.shift)shifts++;if(g.adjusted)adjusted++;if(g.concurrent)concurrent++;}));assert.equal(plan.size,n);}}
+assert.equal(count,636);console.log({notes:count,shifts,adjusted,concurrent});
+const test={measures:[{duration:4,events:[{type:"note",fret:3,string:"e",position:"low",start:0,duration:1},{type:"note",fret:0,string:"e",position:"open",start:1,duration:1},{type:"note",fret:5,string:"B",position:"mid",start:2,duration:1},{type:"note",fret:8,string:"e",position:"upper",start:3,duration:1}]}]};
+const p=planSection(test,{pinkyRequired:false,handPositions:{low:{frets:[1,3]},mid:{frets:[3,5]},upper:{frets:[6,8]}}});assert.deepEqual([...p.values()].map(x=>[x.finger,x.base,x.shift,x.pluck]),[[3,1,false,"i"],[0,null,false,"m"],[3,3,true,"i"],[3,6,true,"m"]]);console.log("Hand guide: PASS");

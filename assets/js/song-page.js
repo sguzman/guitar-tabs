@@ -1,5 +1,6 @@
 import {loadAudit,applyAudit} from "./practice-data.js";
 import {secondsPerUnit,transportTempoBounds} from "./timing.js";
+import {planSection,describeNote,POSITION_KEYS,FINGERS,PLUCK} from "./hand-guide.js";
 
 const body=document.body;
 const slug=body.dataset.song;
@@ -7,6 +8,7 @@ const rootPath=body.dataset.root || "../..";
 const $=s=>document.querySelector(s);
 const STRING_Y={e:19,B:57,G:95,D:133,A:171,E:209};
 
+let handPlans=new Map(), showFingering=true;
 let song=null, selectedSection=-1, flat=[], cursor=0, playing=false, loop=false, audio=null, timers=[], nodes=[], runId=0;
 let masterBus=null, pendingPlay=false;
 let transportUnit=0, transportStartUnit=0, transportAudioStart=0, scheduleIndex=0, schedulerTimer=null, transportFrame=null;
@@ -53,14 +55,39 @@ function renderSectionButtons(){
   song.sections.forEach((s,i)=>{const b=document.createElement("button");b.textContent=s.name;b.className=i===selectedSection?"active":"";b.onclick=()=>{stop(true);selectedSection=i;renderAll();};host.appendChild(b);});
 }
 
+function guideFor(section,mi,ei){return handPlans.get(section.id)?.get(mi+":"+ei);}
+function renderGuide(host){
+  const a=song.arrangement,t=song.taxonomy||{},card=document.createElement("section");
+  card.className="hand-guide";
+  const list=(items)=>Array.isArray(items)&&items.length?items.map(x=>'<li>'+safe(x)+'</li>').join(""):'<li>Not specified in source.</li>';
+  const bands=POSITION_KEYS.filter(k=>a.handPositions?.[k]).map(k=>{const p=a.handPositions[k];return '<div class="position-chip"><i class="position-swatch '+safe(k)+'"></i><span><b>'+safe(p.label)+'</b><small>'+ (k==="open"?"No fretting finger":"Suggested index at fret "+safe(p.frets?.[0]))+'</small></span></div>';}).join("");
+  card.innerHTML='<div class="guide-header"><div><div class="eyebrow">Playing guide</div><h2>How to play this arrangement</h2></div><label class="toggle-control"><input id="showFingering" type="checkbox" '+(showFingering?'checked':'')+'> Show finger labels</label></div>'+
+    '<div class="guide-facts"><div><small>Tuning · low to high</small><b>'+safe(a.tuning?.strings?.join(" · "))+'</b></div><div><small>Strings used</small><b>'+safe(a.stringsUsed?.join(" · ")||"Not specified")+'</b></div><div><small>Fret range</small><b>'+safe(a.fretRange?.min??"—")+'–'+safe(a.fretRange?.max??"—")+'</b></div><div><small>Pinky (original arrangement)</small><b>'+(a.pinkyRequired===false?"Not required":a.pinkyRequired===true?"May be required":"Not specified")+'</b></div></div>'+
+    '<div class="guide-subhead">Original hand-position colors</div><div class="position-chips">'+bands+'</div>'+
+    '<p class="guide-note">Fret number stays inside the colored box. Small labels beneath it are suggested fretting finger (0–4) and plucking finger (p/i/m). A ↔ marks a suggested hand shift. Position colors are recovered from the arrangement; finger assignments are newly generated, not verified original fingerings.</p>'+
+    '<div class="guide-hands"><div><b>Fretting hand (left on a right-handed guitar)</b><p>0 = open · 1 = index · 2 = middle · 3 = ring · 4 = pinky. Move the hand as needed rather than stretching; three-finger suggestions are preferred where the arrangement does not require pinky.</p></div><div><b>Plucking hand (right on a right-handed guitar)</b><p>p = thumb · i = index · m = middle · a = ring. Suggested i/m alternation for treble melodies and thumb on bass strings; use a comfortable alternative if needed.</p></div></div>'+
+    '<details class="guide-detail"><summary>Original technique and learning notes</summary><div class="guide-hands"><div><b>Techniques</b><ul>'+list(t.techniques)+'</ul></div><div><b>Learning goals</b><ul>'+list(t.learningGoals)+'</ul></div><div><b>Arrangement goals</b><ul>'+list(a.simplificationGoals)+'</ul></div></div></details>'+
+    '<div class="guide-inspector" id="noteGuide"><b>Selected note</b><p>Click a fret box to see its fingering and duration.</p></div>';
+  host.appendChild(card);
+  card.querySelector("#showFingering").onchange=e=>{showFingering=e.target.checked;host.classList.toggle("hide-fingering",!showFingering);};
+  host.classList.toggle("hide-fingering",!showFingering);
+}
+function showNoteGuide(section,mi,ei){
+  const e=section?.measures?.[mi]?.events?.[ei],g=section&&guideFor(section,mi,ei),host=$("#noteGuide");
+  if(!host||!g||!e)return;
+  const d=describeNote(e,g,song.musical.unitsPerQuarter);
+  host.innerHTML='<div class="inspector-title"><b>'+safe(section.name)+' · '+safe(section.measures[mi].label)+'</b><span>'+safe(e.string)+' string · fret '+safe(e.fret)+'</span></div><div class="inspector-grid">'+[["Fretting hand",d.left],["Plucking hand",d.right],["Original position",d.position],["Movement",d.shift],["Notated duration",d.timing],["Melody role",d.anchor]].map(([k,v])=>'<div><small>'+safe(k)+'</small><b>'+safe(v)+'</b></div>').join("")+'</div>';
+}
 function renderPractice(){
-  const host=$("#tabs");host.innerHTML="";host.className="card tab-wrap";
+  const host=$("#tabs");host.innerHTML="";host.className="card tab-wrap";renderGuide(host);
   activeSections().forEach(section=>{
     const sec=document.createElement("section");sec.className="section-block";
     const total=section.measures.reduce((a,m)=>a+m.duration,0);
+    const plans=handPlans.get(section.id),shifts=[...plans.values()].filter(g=>g.shift).length;
     sec.innerHTML=`<div class="section-head"><h2>${safe(section.name)}</h2><span>${safe(section.description||"")} · ${section.measures.length} groups</span></div>`;
+    const summary=document.createElement("p");summary.className="section-guide-summary";summary.textContent=plans.size+" notes · "+shifts+" suggested fretting-hand shifts · practice slowly before increasing tempo";sec.appendChild(summary);
     const scroll=document.createElement("div");scroll.className="tab-scroll";
-    const grid=document.createElement("div");grid.className="tab-grid";grid.style.minWidth=`${Math.max(760,total*36)}px`;
+    const grid=document.createElement("div");grid.className="tab-grid";grid.style.minWidth=`${Math.max(760,total*44)}px`;
     const labels=document.createElement("div");labels.className="string-labels";
     ["e","B","G","D","A","E"].forEach(n=>{const d=document.createElement("div");d.className="string-label";d.textContent=n;labels.appendChild(d);});
     const staff=document.createElement("div");staff.className="staff";
@@ -73,16 +100,17 @@ function renderPractice(){
       m.events.forEach((e,ei)=>{
         if(e.type!=="note")return;
         const local=m.duration?(.055*m.duration+e.start*.89):e.start,x=(measureStart+local)/total*100;
-        const n=document.createElement("button");n.type="button";n.className=`note ${e.position}${e.anchor?" anchor":""}`;n.textContent=e.fret;n.style.left=`${x}%`;n.style.top=`${STRING_Y[e.string]}px`;
-        n.dataset.section=section.id;n.dataset.measure=mi;n.dataset.event=ei;n.title=`${e.string} string · fret ${e.fret} · MIDI ${e.midi} · duration ${e.duration}`;
-        n.onclick=()=>auditionPractice(section.id,mi,ei,n);staff.appendChild(n);
+        const n=document.createElement("button");n.type="button";n.className=`note ${e.position}${e.anchor?" anchor":""}`;const g=guideFor(section,mi,ei),d=describeNote(e,g,song.musical.unitsPerQuarter);
+        n.textContent=e.fret;const fingering=document.createElement("span");fingering.className="finger-label";fingering.textContent=(g.shift?"↔ ":"")+g.finger+"·"+(g.pluck||"–");n.appendChild(fingering);n.style.left=`${x}%`;n.style.top=`${STRING_Y[e.string]}px`;
+        n.dataset.section=section.id;n.dataset.measure=mi;n.dataset.event=ei;n.title=e.string+" string · fret "+e.fret+" · "+d.left+" · "+d.right+" · "+d.timing;n.setAttribute("aria-label",n.title);
+        n.onclick=()=>{showNoteGuide(section,mi,ei);auditionPractice(section.id,mi,ei,n);};staff.appendChild(n);
       });
       measureStart+=m.duration;
     });
     const end=document.createElement("span");end.className="measure-line";end.style.left="100%";staff.appendChild(end);
     grid.append(labels,staff);scroll.appendChild(grid);sec.appendChild(scroll);host.appendChild(sec);
   });
-  const leg=document.createElement("div");leg.className="legend";leg.innerHTML='<span><i class="lopen"></i>open</span><span><i class="llow"></i>frets 1–3</span><span><i class="lmid"></i>frets 3–5</span><span><i class="lupper"></i>frets 6–8</span><span><i class="lhigh"></i>frets 8–10</span><span>outlined = salvage anchor</span>';host.appendChild(leg);
+  const leg=document.createElement("div");leg.className="legend";leg.innerHTML='<span><i class="lopen"></i>open</span><span><i class="llow"></i>frets 1–3</span><span><i class="lmid"></i>frets 3–5</span><span><i class="lupper"></i>frets 6–8</span><span><i class="lhigh"></i>frets 8–10</span><span>outlined = melody anchor</span>';host.appendChild(leg);
 }
 
 function renderMetadata(){
@@ -291,7 +319,7 @@ function play(){
   try{Promise.resolve(audio.resume()).then(onReady,onError);}catch(error){onError(error);}
 }
 function findNoteEl(x){return document.querySelector(`.note[data-section="${CSS.escape(x.section.id)}"][data-measure="${x.mi}"][data-event="${x.ei}"]`);}
-function highlight(){document.querySelectorAll(".note.live,.note.next").forEach(n=>n.classList.remove("live","next"));if(!flat.length){return;}const start=flat[cursor].start;flat.forEach(x=>{if(Math.abs(x.start-start)<1e-8)findNoteEl(x)?.classList.add("live");});const next=flat.find(x=>x.start>start+1e-8);if(next){const ns=next.start;flat.forEach(x=>{if(Math.abs(x.start-ns)<1e-8)findNoteEl(x)?.classList.add("next");});}}
+function highlight(){document.querySelectorAll(".note.live,.note.next").forEach(n=>n.classList.remove("live","next"));if(!flat.length){return;}const selected=flat[cursor];showNoteGuide(selected.section,selected.mi,selected.ei);const start=selected.start;flat.forEach(x=>{if(Math.abs(x.start-start)<1e-8)findNoteEl(x)?.classList.add("live");});const next=flat.find(x=>x.start>start+1e-8);if(next){const ns=next.start;flat.forEach(x=>{if(Math.abs(x.start-ns)<1e-8)findNoteEl(x)?.classList.add("next");});}}
 function updateButtons(){$("#play").textContent=pendingPlay?"… Starting audio":playing?"▶ Playing":"▶ Play";$("#loop").classList.toggle("active",loop);}
 function updateStatus(unit=currentTransportUnit()){const total=flat.length,pos=total?cursor+1:0;$("#counter").textContent=`${pos} / ${total}`;const end=playbackEndUnit(),p=end?Math.max(0,Math.min(1,unit/end)):0;$("#progress").style.width=`${p*100}%`;$("#status").textContent=playing?"Playing":pendingPlay?"Starting audio…":(transportUnit>0?"Paused / positioned":"Ready");}
 function auditionPractice(sectionId,mi,ei,el){
@@ -319,6 +347,7 @@ function bind(){
 async function init(){
   song=await fetch(`${rootPath}/data/songs/${slug}.json`).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});
   applyAudit(song,(await loadAudit(rootPath))[slug]);
+  handPlans=new Map(song.sections.map(section=>[section.id,planSection(section,song.arrangement)]));
   renderHero();renderControls(true);bind();renderAll();
 }
 init().catch(err=>{console.error(err);$("#status").textContent="Could not load song JSON.";});

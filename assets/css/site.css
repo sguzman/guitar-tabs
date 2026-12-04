@@ -206,3 +206,17 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:#dce3f0}
 
 /* Guitar practice identity */
 :root{--accent:#5eead4} .hero{border-top:4px solid #5eead4}.brand span{color:#5eead4}.practice-caption{color:#a7c9c5;font-size:.9rem;margin:1rem 0}.song-card{border-radius:12px}.tab-wrap{border-top:3px solid #5eead4}[hidden]{display:none!important}
+
+/* Hand guidance: keep original fret numbers and position colors visually dominant. */
+.hand-guide{border:1px solid #ffffff18;border-radius:15px;padding:16px;margin-bottom:24px;background:#101b21}
+.guide-header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.guide-header h2{margin:.2rem 0 .8rem;font-size:1.3rem}
+.guide-facts,.inspector-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px}
+.guide-facts>div,.inspector-grid>div{display:grid;gap:4px;padding:9px;background:#ffffff07;border:1px solid #ffffff10;border-radius:9px}
+.guide-facts small,.inspector-grid small,.position-chip small{color:var(--muted);font-size:.7rem}
+.guide-facts b,.inspector-grid b{font-size:.85rem;font-weight:650;overflow-wrap:anywhere}
+.guide-subhead{font-size:.82rem;font-weight:750;margin:15px 0 8px}
+.position-chips{display:flex;gap:8px;flex-wrap:wrap}.position-chip{display:flex;gap:7px;align-items:center;padding:7px 9px;border:1px solid #ffffff14;border-radius:8px}.position-chip span{display:grid;gap:2px}.position-chip b{font-size:.8rem}.position-swatch{width:13px;height:25px;border-radius:4px;flex-shrink:0}.position-swatch.open{background:var(--open)}.position-swatch.low{background:var(--low)}.position-swatch.mid{background:var(--mid)}.position-swatch.upper{background:var(--upper)}.position-swatch.high{background:var(--high)}
+.guide-note,.guide-hands p,.section-guide-summary{color:var(--muted);font-size:.82rem;line-height:1.5}.guide-hands{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.guide-hands>div{padding:10px;background:#ffffff05;border-radius:8px}.guide-hands b{font-size:.84rem}.guide-hands p{margin:.35rem 0 0}.guide-hands ul{font-size:.82rem;line-height:1.5;padding-left:18px;color:var(--muted)}.guide-detail{margin-top:12px;font-size:.85rem}.guide-detail summary{cursor:pointer;padding:8px 0;font-weight:700}
+.guide-inspector{margin-top:14px;border-top:1px solid #ffffff18;padding-top:12px}.inspector-title{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:9px;font-size:.85rem}.inspector-title span{color:#bcece0}
+.finger-label{position:absolute;top:100%;left:50%;transform:translateX(-50%);white-space:nowrap;line-height:1;font-size:9px;color:#e3e8ec;text-shadow:0 1px 3px #000,0 0 3px #000;font-weight:700;pointer-events:none;margin-top:1px}.hide-fingering .finger-label{display:none}.note{overflow:visible}
+.section-guide-summary{margin:0 0 8px 2px}
