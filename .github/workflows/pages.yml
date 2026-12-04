@@ -1,0 +1,34 @@
+name: Deploy Guitar Tabs to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Check migrated tabs and timing
+        run: |
+          node scripts/check.mjs
+          node scripts/test-timing.mjs
+          node scripts/test-specimen-alignment.mjs
+          node scripts/test-kirby-candidate.mjs
+      - name: Compile catalog
+        run: node scripts/build-catalog.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+      - uses: actions/deploy-pages@v4
+        id: deployment

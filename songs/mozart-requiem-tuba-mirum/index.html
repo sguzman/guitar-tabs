@@ -39,7 +39,6 @@
     <label class="range">Ring <input id="gate" type="range" min="35" max="105" value="86"><b id="gateOut">86%</b></label>
     <select id="instrument" aria-label="Instrument"></select>
     <button id="loop">↻ Loop</button>
-    <button id="midi" hidden>⇩ MIDI</button>
   </section>
 
   <p class="practice-caption">Guitar tablature · click any fret to audition · choose a section to loop.</p>
@@ -48,7 +47,6 @@
 
   <div class="statusline">
     <label id="salvageWrap" class="toggle-control"><input id="salvage" type="checkbox"> ★ Salvage notes only</label>
-    <label id="followWrap" class="toggle-control" hidden><input id="followCursor" type="checkbox" checked> Track cursor</label>
     <span id="status">Loading…</span>
     <div class="progress"><div id="progress"></div></div>
     <span id="counter">0 / 0</span>

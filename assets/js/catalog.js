@@ -81,9 +81,12 @@ function bind(){
   });
 }
 async function init(){
+  const compiled=await fetch("./data/catalog.json").catch(()=>null);
+  if(compiled?.ok){catalog=(await compiled.json()).songs;}else{
   const data=await fetch("./data/manifest.json").then(r=>r.json());
   const audit=await loadAudit(".");
   catalog=await Promise.all(data.slugs.map(async slug=>{const r=await fetch("./data/songs/"+slug+".json");if(!r.ok)throw Error(slug);return summarize(applyAudit(await r.json(),audit[slug]));}));
+  }
   fillSelect("#category",unique("category"),"categories");
   fillSelect("#era",unique("era"),"eras");
   fillSelect("#sourceMedium",unique("sourceMedium"),"sources");
