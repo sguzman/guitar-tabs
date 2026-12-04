@@ -9,3 +9,5 @@ Source snapshot: [Music Gallery aeb619d149ea248e749f35264afb61a35d9454ce](https:
 - Automated local check available: `node scripts/check.mjs` (not yet executed in a Node runtime by this agent).
 - Live Pages deployment and interactive browser QA still need verification.
 - Music Gallery source cleanup must follow verified preservation here. Source repository still has its original data; full arrangements must remain unchanged.
+
+- Main published at 139fac7f551f251ef021f4633e79a2f68255c223; also migrated the bounded Kirby guitar candidate and the original practice-specific regression checks.
