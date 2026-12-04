@@ -13,3 +13,7 @@ Source snapshot: [Music Gallery aeb619d149ea248e749f35264afb61a35d9454ce](https:
 - Main published at 139fac7f551f251ef021f4633e79a2f68255c223; also migrated the bounded Kirby guitar candidate and the original practice-specific regression checks.
 
 - Dedicated guitar renderer now excludes the full-score view and MIDI export. Added Pages deployment and compact catalog generation; deployment verification pending.
+
+## Playing-guide restoration (December 4, 2026)
+
+Reviewed the August 19 historical standalone HTML and Music Gallery history: original colored boxes were fretting-position cues, not per-note finger instructions. The canonical arrangements retain position bands, strings, pinky requirements, learning goals and technique notes. The new guide surfaces those fields; separately labeled suggested fretting/plucking finger assignments, shifts, and note timing are generated without changing any song data. All 32 song-file blob IDs were unchanged after the guide commit; automated fingering tests passed in run 47359685645. Final deployment and physical playability/visual QA are separate checks.

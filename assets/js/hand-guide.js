@@ -3,7 +3,7 @@ export const FINGERS=["Open string","Index","Middle","Ring","Pinky"];
 export const PLUCK={p:"Thumb",i:"Index",m:"Middle",a:"Ring"};
 export const POSITION_KEYS=["open","low","mid","upper","high"];
 export function planSection(section,arrangement){
-  const out=new Map();let previousBase=null,alternate=0,lastOnset=null,offset=0;
+  const out=new Map();let previousBase=null,alternate=0,offset=0;
   const fingerLimit=arrangement.pinkyRequired===true?4:3;
   section.measures.forEach((measure,mi)=>{
     measure.events.forEach((e,ei)=>{
@@ -29,7 +29,6 @@ export function planSection(section,arrangement){
       let pluck=null;
       if(!concurrent){if(["E","A","D"].includes(e.string))pluck="p";else{pluck=alternate%2?"m":"i";alternate++;}}
       out.set(mi+":"+ei,{finger,base,shift,adjusted,pluck,position:e.position,positionLabel:original?.label||e.position,anchor:Boolean(e.anchor),onset,duration:e.duration,concurrent});
-      lastOnset=onset;
     });offset+=measure.duration;
   });
   return out;
@@ -37,5 +36,6 @@ export function planSection(section,arrangement){
 export function describeNote(e,g,unitsPerQuarter=1){
   const left=g.finger===0?"Open string — no fretting finger":FINGERS[g.finger]+" ("+g.finger+"), index at fret "+g.base;
   const right=g.pluck?PLUCK[g.pluck]+" ("+g.pluck+")":"Choose plucking fingers for simultaneous notes";
-  return {left,right,position:g.positionLabel,shift:g.shift?"Shift index to fret "+g.base:g.adjusted?"Adjusted suggested position":"No fretting-hand shift marked",timing:(e.duration/(unitsPerQuarter||1)).toFixed(3).replace(/\.?0+$/,"")+" quarter-note units",anchor:g.anchor?"Melody anchor":"Passing / other note"};
+  const q=n=>String(Number((n/(unitsPerQuarter||1)).toFixed(3)))+" quarter-note units";
+  return {left,right,position:g.positionLabel,attack:q(e.start),shift:g.shift?"Shift index to fret "+g.base:g.adjusted?"Adjusted suggested position":"No fretting-hand shift marked",timing:q(e.duration),anchor:g.anchor?"Melody anchor":"Passing / other note"};
 }

@@ -64,7 +64,7 @@ function renderGuide(host){
   card.innerHTML='<div class="guide-header"><div><div class="eyebrow">Playing guide</div><h2>How to play this arrangement</h2></div><label class="toggle-control"><input id="showFingering" type="checkbox" '+(showFingering?'checked':'')+'> Show finger labels</label></div>'+
     '<div class="guide-facts"><div><small>Tuning · low to high</small><b>'+safe(a.tuning?.strings?.join(" · "))+'</b></div><div><small>Strings used</small><b>'+safe(a.stringsUsed?.join(" · ")||"Not specified")+'</b></div><div><small>Fret range</small><b>'+safe(a.fretRange?.min??"—")+'–'+safe(a.fretRange?.max??"—")+'</b></div><div><small>Pinky (original arrangement)</small><b>'+(a.pinkyRequired===false?"Not required":a.pinkyRequired===true?"May be required":"Not specified")+'</b></div></div>'+
     '<div class="guide-subhead">Original hand-position colors</div><div class="position-chips">'+bands+'</div>'+
-    '<p class="guide-note">Fret number stays inside the colored box. Small labels beneath it are suggested fretting finger (0–4) and plucking finger (p/i/m). A ↔ marks a suggested hand shift. Position colors are recovered from the arrangement; finger assignments are newly generated, not verified original fingerings.</p>'+
+    '<p class="guide-note">Fret number stays inside the colored box. Small labels beneath it are suggested fretting finger (0–4) and plucking finger (p/i/m). A ↔ marks a suggested hand shift. Position colors are recovered from the arrangement; finger assignments are newly generated, not verified original fingerings. Articulation, muting, dynamics and expression are not prescribed when absent from the source.</p>'+
     '<div class="guide-hands"><div><b>Fretting hand (left on a right-handed guitar)</b><p>0 = open · 1 = index · 2 = middle · 3 = ring · 4 = pinky. Move the hand as needed rather than stretching; three-finger suggestions are preferred where the arrangement does not require pinky.</p></div><div><b>Plucking hand (right on a right-handed guitar)</b><p>p = thumb · i = index · m = middle · a = ring. Suggested i/m alternation for treble melodies and thumb on bass strings; use a comfortable alternative if needed.</p></div></div>'+
     '<details class="guide-detail"><summary>Original technique and learning notes</summary><div class="guide-hands"><div><b>Techniques</b><ul>'+list(t.techniques)+'</ul></div><div><b>Learning goals</b><ul>'+list(t.learningGoals)+'</ul></div><div><b>Arrangement goals</b><ul>'+list(a.simplificationGoals)+'</ul></div></div></details>'+
     '<div class="guide-inspector" id="noteGuide"><b>Selected note</b><p>Click a fret box to see its fingering and duration.</p></div>';
@@ -76,7 +76,7 @@ function showNoteGuide(section,mi,ei){
   const e=section?.measures?.[mi]?.events?.[ei],g=section&&guideFor(section,mi,ei),host=$("#noteGuide");
   if(!host||!g||!e)return;
   const d=describeNote(e,g,song.musical.unitsPerQuarter);
-  host.innerHTML='<div class="inspector-title"><b>'+safe(section.name)+' · '+safe(section.measures[mi].label)+'</b><span>'+safe(e.string)+' string · fret '+safe(e.fret)+'</span></div><div class="inspector-grid">'+[["Fretting hand",d.left],["Plucking hand",d.right],["Original position",d.position],["Movement",d.shift],["Notated duration",d.timing],["Melody role",d.anchor]].map(([k,v])=>'<div><small>'+safe(k)+'</small><b>'+safe(v)+'</b></div>').join("")+'</div>';
+  host.innerHTML='<div class="inspector-title"><b>'+safe(section.name)+' · '+safe(section.measures[mi].label)+'</b><span>'+safe(e.string)+' string · fret '+safe(e.fret)+'</span></div><div class="inspector-grid">'+[["Fretting hand",d.left],["Plucking hand",d.right],["Original position",d.position],["Movement",d.shift],["Attack within group",d.attack],["Notated duration",d.timing],["Melody role",d.anchor]].map(([k,v])=>'<div><small>'+safe(k)+'</small><b>'+safe(v)+'</b></div>').join("")+'</div>';
 }
 function renderPractice(){
   const host=$("#tabs");host.innerHTML="";host.className="card tab-wrap";renderGuide(host);
@@ -103,7 +103,7 @@ function renderPractice(){
         const n=document.createElement("button");n.type="button";n.className=`note ${e.position}${e.anchor?" anchor":""}`;const g=guideFor(section,mi,ei),d=describeNote(e,g,song.musical.unitsPerQuarter);
         n.textContent=e.fret;const fingering=document.createElement("span");fingering.className="finger-label";fingering.textContent=(g.shift?"↔ ":"")+g.finger+"·"+(g.pluck||"–");n.appendChild(fingering);n.style.left=`${x}%`;n.style.top=`${STRING_Y[e.string]}px`;
         n.dataset.section=section.id;n.dataset.measure=mi;n.dataset.event=ei;n.title=e.string+" string · fret "+e.fret+" · "+d.left+" · "+d.right+" · "+d.timing;n.setAttribute("aria-label",n.title);
-        n.onclick=()=>{showNoteGuide(section,mi,ei);auditionPractice(section.id,mi,ei,n);};staff.appendChild(n);
+        n.onclick=()=>auditionPractice(section.id,mi,ei,n);staff.appendChild(n);
       });
       measureStart+=m.duration;
     });
@@ -323,7 +323,7 @@ function highlight(){document.querySelectorAll(".note.live,.note.next").forEach(
 function updateButtons(){$("#play").textContent=pendingPlay?"… Starting audio":playing?"▶ Playing":"▶ Play";$("#loop").classList.toggle("active",loop);}
 function updateStatus(unit=currentTransportUnit()){const total=flat.length,pos=total?cursor+1:0;$("#counter").textContent=`${pos} / ${total}`;const end=playbackEndUnit(),p=end?Math.max(0,Math.min(1,unit/end)):0;$("#progress").style.width=`${p*100}%`;$("#status").textContent=playing?"Playing":pendingPlay?"Starting audio…":(transportUnit>0?"Paused / positioned":"Ready");}
 function auditionPractice(sectionId,mi,ei,el){
-  pause();const myRun=++runId;
+  pause();showNoteGuide(song.sections.find(s=>s.id===sectionId),mi,ei);const myRun=++runId;
   try{ensureAudio();}
   catch(error){console.error("Audio initialization failed",error);$("#status").textContent="Audio unavailable in this browser.";return;}
   const sound=()=>{

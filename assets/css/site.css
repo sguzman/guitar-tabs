@@ -220,3 +220,6 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:#dce3f0}
 .guide-inspector{margin-top:14px;border-top:1px solid #ffffff18;padding-top:12px}.inspector-title{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:9px;font-size:.85rem}.inspector-title span{color:#bcece0}
 .finger-label{position:absolute;top:100%;left:50%;transform:translateX(-50%);white-space:nowrap;line-height:1;font-size:9px;color:#e3e8ec;text-shadow:0 1px 3px #000,0 0 3px #000;font-weight:700;pointer-events:none;margin-top:1px}.hide-fingering .finger-label{display:none}.note{overflow:visible}
 .section-guide-summary{margin:0 0 8px 2px}
+
+/* Leave room for the low-E string's fingering caption. */
+.staff{height:246px}.guide-inspector{min-width:0}.finger-label{font-size:10px}
