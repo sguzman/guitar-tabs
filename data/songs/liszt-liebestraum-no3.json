@@ -1,0 +1,588 @@
+{
+  "$schema": "../song.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "liszt-liebestraum-no3",
+  "slug": "liszt-liebestraum-no3",
+  "identity": {
+    "title": "Liebesträume No. 3 in A-flat major, S.541/3",
+    "displayTitle": "Liszt — Liebestraum No. 3",
+    "shortTitle": "Liebestraum No. 3",
+    "composer": {
+      "name": "Franz Liszt"
+    },
+    "aliases": [
+      "Liebestraum No. 3",
+      "Liebesträume No. 3",
+      "Love Dream No. 3",
+      "O lieb, so lang du lieben kannst"
+    ],
+    "catalogue": "S.541/3"
+  },
+  "origin": {
+    "category": "classical",
+    "era": "Romantic",
+    "year": 1850,
+    "sourceMedium": "solo piano",
+    "franchise": null,
+    "originalKey": "A-flat major",
+    "originalInstrumentation": "solo piano"
+  },
+  "arrangement": {
+    "name": "Source-voice cantabile excerpt",
+    "type": "melody-only",
+    "targetInstrument": "steel-string acoustic guitar",
+    "tuning": {
+      "name": "Standard tuning",
+      "strings": [
+        "E2",
+        "A2",
+        "D3",
+        "G3",
+        "B3",
+        "E4"
+      ]
+    },
+    "arrangedKey": "A-flat major",
+    "difficulty": {
+      "label": "beginner",
+      "rating": 2,
+      "scale": 5
+    },
+    "fretRange": {
+      "min": 0,
+      "max": 3
+    },
+    "stringsUsed": [
+      "G",
+      "B",
+      "e"
+    ],
+    "handPositions": {
+      "low": {
+        "label": "Frets 1–3",
+        "frets": [
+          1,
+          3
+        ],
+        "color": "#4765ff"
+      },
+      "mid": {
+        "label": "Frets 3–5",
+        "frets": [
+          3,
+          5
+        ],
+        "color": "#1fa874"
+      },
+      "upper": {
+        "label": "Frets 6–8",
+        "frets": [
+          6,
+          8
+        ],
+        "color": "#ad6ce7"
+      },
+      "high": {
+        "label": "Frets 8–10",
+        "frets": [
+          8,
+          10
+        ],
+        "color": "#e0704f"
+      },
+      "open": {
+        "label": "Open string",
+        "frets": [
+          0,
+          0
+        ],
+        "color": "#d8dee9"
+      }
+    },
+    "pinkyRequired": false,
+    "simplificationGoals": [
+      "preserve Liszt's source-notated cantabile line rather than infer melody from the arpeggio texture",
+      "retain source attack times and durations for the selected upper-staff voice",
+      "remove accompaniment while preserving the original pitch register where it fits standard guitar",
+      "prefer open strings and low-position fingerings"
+    ]
+  },
+  "musical": {
+    "meter": "6/4",
+    "tempoUnit": "quarter note",
+    "unitsPerQuarter": 1,
+    "defaultBpm": 76,
+    "bpmRange": [
+      38,
+      152
+    ]
+  },
+  "playback": {
+    "defaultInstrument": "guitar",
+    "instrumentOptions": [
+      "guitar",
+      "piano",
+      "both"
+    ],
+    "gatePercent": 92,
+    "webAudio": true,
+    "midiExport": true,
+    "sectionLooping": true,
+    "synchronizedHighlighting": true,
+    "salvageMode": true
+  },
+  "taxonomy": {
+    "genres": [
+      "classical",
+      "romantic",
+      "piano miniature"
+    ],
+    "moods": [
+      "romantic",
+      "lyrical",
+      "tender",
+      "yearning",
+      "cantabile"
+    ],
+    "tags": [
+      "Liszt",
+      "Liebestraum",
+      "Liebesträume",
+      "S.541",
+      "A-flat major",
+      "public domain",
+      "melody-only"
+    ],
+    "techniques": [
+      "single-note melody",
+      "sustained notes",
+      "open strings",
+      "low-position shifts"
+    ],
+    "learningGoals": [
+      "melody recognition",
+      "phrasing",
+      "sustain",
+      "timing",
+      "source-to-guitar reduction"
+    ]
+  },
+  "search": {
+    "aliases": [
+      "Liebestraum No. 3",
+      "Liebesträume No. 3",
+      "Love Dream No. 3"
+    ],
+    "facets": {
+      "category": "classical",
+      "era": "Romantic",
+      "sourceMedium": "solo piano",
+      "difficulty": "beginner",
+      "meter": "6/4",
+      "composer": "Franz Liszt",
+      "maxFret": 3,
+      "timingMethod": "MuseTrainer public-domain MXL; exact upper-staff voice-2 extraction for source measures 12–22",
+      "pinkyRequired": false,
+      "moods": [
+        "romantic",
+        "lyrical",
+        "tender",
+        "yearning",
+        "cantabile"
+      ],
+      "genres": [
+        "classical",
+        "romantic",
+        "piano miniature"
+      ],
+      "tags": [
+        "Liszt",
+        "Liebestraum",
+        "Liebesträume",
+        "S.541",
+        "A-flat major",
+        "public domain",
+        "melody-only"
+      ],
+      "instrumentOptions": [
+        "guitar",
+        "piano",
+        "both"
+      ],
+      "arrangementType": "melody-only",
+      "arrangedKey": "A-flat major",
+      "noteConfidence": "high",
+      "timingConfidence": "high"
+    },
+    "text": ""
+  },
+  "verification": {
+    "notes": {
+      "confidence": "high"
+    },
+    "timing": {
+      "confidence": "high",
+      "method": "Direct MusicXML extraction from upper staff voice 2 for source measures 12–22; attacks and written durations retained in quarter-note units."
+    },
+    "needsReview": true,
+    "notesAboutQuality": [
+      "Practice mode is an explicit source-voice derivative, not an attempt to collapse the complete piano texture into guitar.",
+      "Full Rendition is generated independently from the complete MXL and preserves both piano staves, voices, key changes, and source tempo map.",
+      "Practice playback defaults to half of the opening score tempo for easier study; Full Rendition uses the source tempo map at its default transport setting."
+    ],
+    "sourceAlignment": {
+      "status": "exact-for-selected-source-voice",
+      "provider": "MuseTrainer public-domain MusicXML library",
+      "sourceRepository": "musetrainer/library",
+      "sourceRepositoryCommit": "9128876f6164d96997c877a2be843349a32bdabb",
+      "sourcePath": "scores/Liebestraum_No._3_in_A_Major.mxl",
+      "sourceBlobSha": "332699a70b57469cb86f450e67ca8fac0ea4346a",
+      "exactScope": {
+        "staff": 1,
+        "voice": 2,
+        "sourceMeasures": [
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22"
+        ]
+      },
+      "fullArtifact": "data/ingested/liszt-liebestraum-no3.full.json",
+      "sourceFacts": [
+        "A-flat major",
+        "6/4",
+        "complete piano grand staff",
+        "source tempo map retained"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "MuseTrainer public-domain MusicXML library — Liebestraum No. 3",
+      "url": "https://github.com/musetrainer/library/blob/9128876f6164d96997c877a2be843349a32bdabb/scores/Liebestraum_No._3_in_A_Major.mxl",
+      "kind": "public-domain MXL transcription",
+      "evidence": "complete symbolic piano score used for both Full Rendition ingestion and the source-voice practice derivative"
+    }
+  ],
+  "rights": {
+    "composition": "public domain",
+    "source": "provider classifies the MusicXML library as public domain",
+    "arrangement": "original educational guitar derivative from the selected source voice"
+  },
+  "presentation": {
+    "accent": "#b36b96",
+    "accentDark": "#8d4c73",
+    "description": "A source-voice guitar study of the famous cantabile line paired with the complete two-staff Liszt piano score."
+  },
+  "sections": [
+    {
+      "id": "cantabile-entry",
+      "name": "Cantabile entry",
+      "description": "Source upper-staff voice 2, measures 12–16: pickup into the singing theme.",
+      "measures": [
+        {
+          "label": "12",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 1,
+              "position": "low",
+              "midi": 56,
+              "start": 5.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "13",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "position": "open",
+              "midi": 55,
+              "start": 2.5,
+              "duration": 0.5,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 1,
+              "position": "low",
+              "midi": 56,
+              "start": 3,
+              "duration": 2.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 3,
+              "position": "low",
+              "midi": 58,
+              "start": 5.5,
+              "duration": 0.5,
+              "anchor": false
+            }
+          ]
+        },
+        {
+          "label": "14",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "position": "low",
+              "midi": 60,
+              "start": 0,
+              "duration": 3,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "position": "low",
+              "midi": 60,
+              "start": 5.5,
+              "duration": 0.5,
+              "anchor": false
+            }
+          ]
+        },
+        {
+          "label": "15",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 0,
+              "position": "open",
+              "midi": 59,
+              "start": 2.5,
+              "duration": 0.5,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "position": "low",
+              "midi": 60,
+              "start": 3,
+              "duration": 2.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "position": "low",
+              "midi": 62,
+              "start": 5.5,
+              "duration": 0.5,
+              "anchor": false
+            }
+          ]
+        },
+        {
+          "label": "16",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "position": "open",
+              "midi": 64,
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantabile-continuation",
+      "name": "Cantabile continuation",
+      "description": "Source upper-staff voice 2, measures 17–22: the long-breathed continuation and answer.",
+      "measures": [
+        {
+          "label": "17",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "position": "open",
+              "midi": 64,
+              "start": 0,
+              "duration": 3,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "18",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "position": "open",
+              "midi": 64,
+              "start": 0,
+              "duration": 3,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "19",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 2,
+              "position": "low",
+              "midi": 61,
+              "start": 0,
+              "duration": 5,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "20",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 3,
+              "position": "low",
+              "midi": 58,
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 2,
+              "position": "low",
+              "midi": 61,
+              "start": 3,
+              "duration": 2,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "21",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 3,
+              "position": "low",
+              "midi": 58,
+              "start": 0,
+              "duration": 1,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 2,
+              "position": "low",
+              "midi": 61,
+              "start": 3,
+              "duration": 2,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "22",
+          "duration": 6,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 3,
+              "position": "low",
+              "midi": 58,
+              "start": 0,
+              "duration": 1,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "position": "open",
+              "midi": 64,
+              "start": 3,
+              "duration": 3,
+              "anchor": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "sections": 2,
+    "measuresOrPracticeGroups": 11,
+    "notes": 19,
+    "uniqueMidiPitches": 8,
+    "minFret": 0,
+    "maxFret": 3,
+    "openStringNotes": 6,
+    "anchorNotes": 12,
+    "durationUnits": 66,
+    "durationQuarterNotes": 66,
+    "estimatedSecondsAtDefaultTempo": 52.1
+  }
+}
