@@ -1,0 +1,746 @@
+{
+  "$schema": "../song.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "schubert-serenade",
+  "slug": "schubert-serenade",
+  "identity": {
+    "title": "Ständchen, D.957 No. 4",
+    "displayTitle": "Schubert — Serenade (Ständchen)",
+    "shortTitle": "Serenade (Ständchen)",
+    "composer": {
+      "name": "Franz Schubert"
+    },
+    "aliases": [
+      "Schubert Serenade",
+      "Staendchen",
+      "Ständchen"
+    ],
+    "catalogue": "D.957 No. 4"
+  },
+  "origin": {
+    "category": "classical",
+    "era": "Romantic",
+    "year": 1828,
+    "sourceMedium": "voice and piano",
+    "franchise": null,
+    "originalKey": "D minor",
+    "originalInstrumentation": "voice and piano"
+  },
+  "arrangement": {
+    "name": "Beginner melodic spine",
+    "type": "melody-only",
+    "targetInstrument": "steel-string acoustic guitar",
+    "tuning": {
+      "name": "Standard tuning",
+      "strings": [
+        "E2",
+        "A2",
+        "D3",
+        "G3",
+        "B3",
+        "E4"
+      ]
+    },
+    "arrangedKey": "D minor",
+    "difficulty": {
+      "label": "beginner",
+      "rating": 3,
+      "scale": 5
+    },
+    "fretRange": {
+      "min": 0,
+      "max": 6
+    },
+    "stringsUsed": [
+      "e",
+      "B",
+      "G"
+    ],
+    "handPositions": {
+      "low": {
+        "label": "Frets 1–3",
+        "frets": [
+          1,
+          3
+        ],
+        "color": "#4765ff"
+      },
+      "mid": {
+        "label": "Frets 3–5",
+        "frets": [
+          3,
+          5
+        ],
+        "color": "#1fa874"
+      },
+      "upper": {
+        "label": "Frets 6–8",
+        "frets": [
+          6,
+          8
+        ],
+        "color": "#ad6ce7"
+      },
+      "high": {
+        "label": "Frets 8–10",
+        "frets": [
+          8,
+          10
+        ],
+        "color": "#e0704f"
+      },
+      "open": {
+        "label": "Open string",
+        "frets": [
+          0,
+          0
+        ],
+        "color": "#d8dee9"
+      }
+    },
+    "pinkyRequired": false,
+    "simplificationGoals": [
+      "preserve the recognizable melodic contour",
+      "prioritize anchor notes that let the ear recover the tune",
+      "remove accompaniment and dense harmony",
+      "prefer open strings and compact three-finger hand positions"
+    ]
+  },
+  "musical": {
+    "meter": "3/4",
+    "tempoUnit": "quarter note",
+    "unitsPerQuarter": 1,
+    "defaultBpm": 90,
+    "bpmRange": [
+      45,
+      120
+    ]
+  },
+  "playback": {
+    "defaultInstrument": "guitar",
+    "instrumentOptions": [
+      "guitar",
+      "piano",
+      "both"
+    ],
+    "gatePercent": 86,
+    "webAudio": true,
+    "midiExport": true,
+    "sectionLooping": true,
+    "synchronizedHighlighting": true,
+    "salvageMode": true
+  },
+  "taxonomy": {
+    "genres": [
+      "classical",
+      "lied",
+      "romantic"
+    ],
+    "moods": [
+      "tender",
+      "yearning",
+      "lyrical",
+      "night",
+      "intimate"
+    ],
+    "tags": [
+      "Schubert",
+      "Ständchen",
+      "Serenade",
+      "Schwanengesang",
+      "D.957",
+      "triplets",
+      "public domain"
+    ],
+    "techniques": [
+      "single-note melody",
+      "position shifts",
+      "open strings"
+    ],
+    "learningGoals": [
+      "melody recognition",
+      "left-hand position awareness",
+      "timing",
+      "ear-guided recovery"
+    ]
+  },
+  "search": {
+    "aliases": [
+      "Schubert Serenade",
+      "Staendchen",
+      "Ständchen"
+    ],
+    "facets": {
+      "category": "classical",
+      "era": "Romantic",
+      "sourceMedium": "voice and piano",
+      "difficulty": "beginner",
+      "meter": "3/4",
+      "composer": "Franz Schubert",
+      "maxFret": 6,
+      "timingMethod": "OpenScore/IMSLP-derived exact pitch-class and duration alignment for retained excerpt",
+      "pinkyRequired": false,
+      "moods": [
+        "tender",
+        "yearning",
+        "lyrical",
+        "night",
+        "intimate"
+      ],
+      "genres": [
+        "classical",
+        "lied",
+        "romantic"
+      ],
+      "tags": [
+        "Schubert",
+        "Ständchen",
+        "Serenade",
+        "Schwanengesang",
+        "D.957",
+        "triplets",
+        "public domain"
+      ],
+      "instrumentOptions": [
+        "guitar",
+        "piano",
+        "both"
+      ],
+      "arrangementType": "melody-only",
+      "arrangedKey": "D minor",
+      "noteConfidence": "high",
+      "timingConfidence": "high"
+    },
+    "text": "ständchen, d.957 no. 4 schubert — serenade (ständchen) franz schubert classical romantic voice and piano beginner 3/4 d minor schubert serenade staendchen ständchen classical lied romantic tender yearning lyrical night intimate schubert ständchen serenade schwanengesang d.957 triplets public domain single-note melody position shifts open strings melody recognition left-hand position awareness timing ear-guided recovery"
+  },
+  "verification": {
+    "notes": {
+      "confidence": "high"
+    },
+    "timing": {
+      "confidence": "high",
+      "method": "OpenScore/Lieder CC0 vocal-staff alignment against IMSLP-sourced transcription; all eight retained groups match source pitch class and notated duration"
+    },
+    "needsReview": false,
+    "notesAboutQuality": [
+      "The attached alternate HTML files were used as a visual design reference only; their note data was not trusted.",
+      "This is a simplified educational melody arrangement, not a complete score.",
+      "Full Rendition vocal balance normalized: the voice remains clearly present but no longer dominates the two piano staves."
+    ],
+    "sourceAlignment": {
+      "status": "complete-for-retained-excerpt",
+      "provider": "OpenScore/Lieder",
+      "sourceBasis": "Transcribed from IMSLP #60828",
+      "license": "CC0",
+      "repository": "OpenScore/Lieder",
+      "repositoryCommit": "38c5db510224d9facdc4b08d741fc788cfb58ea8",
+      "sourcePath": "scores/Schubert,_Franz/Schwanengesang,_D.957/04_Ständchen/lc5004835.mscx",
+      "sourceBlobSha": "fa6bb74dfa79d0df24ba6e60c9039b53b96dd005",
+      "sourceMeasureMapping": [
+        {
+          "galleryGroups": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "sourceMeasures": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "galleryGroups": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "sourceMeasures": [
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "transformation": "pitch class and duration preserved; selected high notes lowered by one octave for guitar realization",
+      "tempoStanding": "Original/source wording is Mässig; numeric transport BPM is an application practice setting, not claimed as a Schubert metronome mark."
+    }
+  },
+  "sources": [
+    {
+      "label": "IMSLP — Schwanengesang, D.957",
+      "url": "https://imslp.org/wiki/Schwanengesang,_D.957_(Schubert,_Franz)",
+      "kind": "public-domain score reference"
+    },
+    {
+      "label": "OpenScore/Lieder — Schubert Ständchen D.957 No.4",
+      "url": "https://github.com/OpenScore/Lieder/tree/38c5db510224d9facdc4b08d741fc788cfb58ea8/scores/Schubert,_Franz/Schwanengesang,_D.957/04_St%C3%A4ndchen",
+      "kind": "CC0 machine-readable vocal/piano score derived from IMSLP #60828",
+      "evidence": "exact pitch-class and notated-duration alignment for all retained Gallery groups"
+    }
+  ],
+  "rights": {
+    "composition": "public domain",
+    "arrangement": "original simplified educational arrangement"
+  },
+  "presentation": {
+    "accent": "#9bb7ff",
+    "accentDark": "#9bb7ff",
+    "description": "Two source-aligned vocal phrases from Ständchen, lowered by octave where needed for compact guitar range."
+  },
+  "sections": [
+    {
+      "id": "opening",
+      "name": "The serenade",
+      "description": "Original opening contour with the real triplet feel.",
+      "measures": [
+        {
+          "label": "1",
+          "duration": 3,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 0.333333,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 6,
+              "midi": 70,
+              "position": "upper",
+              "start": 0.333333,
+              "duration": 0.333333,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0.666667,
+              "duration": 0.333333,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 1,
+              "duration": 1.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 2.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "2",
+          "duration": 3,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 0,
+              "duration": 0.333333,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0.333333,
+              "duration": 0.333333,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 0.666667,
+              "duration": 0.333333,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 1,
+              "duration": 1,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 2,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "rest",
+              "start": 2.5,
+              "duration": 0.5
+            }
+          ]
+        },
+        {
+          "label": "3",
+          "duration": 3,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 1.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 2,
+              "duration": 0.333333,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 1,
+              "midi": 65,
+              "position": "low",
+              "start": 2.333333,
+              "duration": 0.333333,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 2.666667,
+              "duration": 0.333333,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "4",
+          "duration": 3,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 1,
+              "midi": 65,
+              "position": "low",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "rest",
+              "start": 2,
+              "duration": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "name": "Higher answer",
+      "description": "The same singing shape raised and intensified.",
+      "measures": [
+        {
+          "label": "5",
+          "duration": 3,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 0.333333,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 6,
+              "midi": 70,
+              "position": "upper",
+              "start": 0.333333,
+              "duration": 0.333333,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0.666667,
+              "duration": 0.333333,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 6,
+              "midi": 65,
+              "position": "upper",
+              "start": 1,
+              "duration": 1.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 2.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "6",
+          "duration": 3,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 0,
+              "duration": 0.333333,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0.333333,
+              "duration": 0.333333,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 0.666667,
+              "duration": 0.333333,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 5,
+              "midi": 64,
+              "position": "mid",
+              "start": 1,
+              "duration": 1.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 2.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "7",
+          "duration": 3,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 0,
+              "duration": 1.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 6,
+              "midi": 70,
+              "position": "upper",
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 6,
+              "midi": 70,
+              "position": "upper",
+              "start": 2,
+              "duration": 0.333333,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 2.333333,
+              "duration": 0.333333,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 2.666667,
+              "duration": 0.333333,
+              "anchor": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "name": "Second phrase close",
+      "description": "Source-aligned close of the second selected vocal phrase.",
+      "measures": [
+        {
+          "label": "8",
+          "duration": 3,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "rest",
+              "start": 2,
+              "duration": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "sections": 3,
+    "measuresOrPracticeGroups": 8,
+    "notes": 32,
+    "uniqueMidiPitches": 7,
+    "minFret": 0,
+    "maxFret": 6,
+    "openStringNotes": 1,
+    "anchorNotes": 24,
+    "durationUnits": 24,
+    "estimatedSecondsAtDefaultTempo": 16,
+    "explicitRests": 3
+  }
+}

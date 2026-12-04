@@ -1,0 +1,845 @@
+{
+  "$schema": "../song.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "sugar-plum-fairy",
+  "slug": "sugar-plum-fairy",
+  "identity": {
+    "title": "Dance of the Sugar Plum Fairy",
+    "displayTitle": "Tchaikovsky — Dance of the Sugar Plum Fairy",
+    "shortTitle": "Dance of the Sugar Plum Fairy",
+    "composer": {
+      "name": "Pyotr Ilyich Tchaikovsky"
+    },
+    "aliases": [
+      "Sugar Plum Fairy",
+      "Dance of the Sugarplum Fairy"
+    ],
+    "catalogue": "The Nutcracker, Op. 71"
+  },
+  "origin": {
+    "category": "classical",
+    "era": "Romantic",
+    "year": 1892,
+    "sourceMedium": "orchestra with celesta",
+    "franchise": "The Nutcracker",
+    "originalKey": "E minor",
+    "originalInstrumentation": "orchestra with celesta"
+  },
+  "arrangement": {
+    "name": "Beginner melodic spine",
+    "type": "melody-only",
+    "targetInstrument": "steel-string acoustic guitar",
+    "tuning": {
+      "name": "Standard tuning",
+      "strings": [
+        "E2",
+        "A2",
+        "D3",
+        "G3",
+        "B3",
+        "E4"
+      ]
+    },
+    "arrangedKey": "E minor",
+    "difficulty": {
+      "label": "beginner",
+      "rating": 2,
+      "scale": 5
+    },
+    "fretRange": {
+      "min": 0,
+      "max": 5
+    },
+    "stringsUsed": [
+      "e",
+      "B",
+      "G"
+    ],
+    "handPositions": {
+      "low": {
+        "label": "Frets 1–3",
+        "frets": [
+          1,
+          3
+        ],
+        "color": "#4765ff"
+      },
+      "mid": {
+        "label": "Frets 3–5",
+        "frets": [
+          3,
+          5
+        ],
+        "color": "#1fa874"
+      },
+      "upper": {
+        "label": "Frets 6–8",
+        "frets": [
+          6,
+          8
+        ],
+        "color": "#ad6ce7"
+      },
+      "high": {
+        "label": "Frets 8–10",
+        "frets": [
+          8,
+          10
+        ],
+        "color": "#e0704f"
+      },
+      "open": {
+        "label": "Open string",
+        "frets": [
+          0,
+          0
+        ],
+        "color": "#d8dee9"
+      }
+    },
+    "pinkyRequired": false,
+    "simplificationGoals": [
+      "preserve the recognizable melodic contour",
+      "prioritize anchor notes that let the ear recover the tune",
+      "remove accompaniment and dense harmony",
+      "prefer open strings and compact three-finger hand positions"
+    ]
+  },
+  "musical": {
+    "meter": "2/4",
+    "tempoUnit": "quarter note",
+    "unitsPerQuarter": 1,
+    "defaultBpm": 62,
+    "bpmRange": [
+      45,
+      100
+    ]
+  },
+  "playback": {
+    "defaultInstrument": "celesta",
+    "instrumentOptions": [
+      "celesta",
+      "guitar",
+      "piano",
+      "guitar-celesta",
+      "guitar-piano"
+    ],
+    "gatePercent": 86,
+    "webAudio": true,
+    "midiExport": true,
+    "sectionLooping": true,
+    "synchronizedHighlighting": true,
+    "salvageMode": true
+  },
+  "taxonomy": {
+    "genres": [
+      "classical",
+      "ballet",
+      "romantic"
+    ],
+    "moods": [
+      "eerie",
+      "delicate",
+      "magical",
+      "playful",
+      "mysterious"
+    ],
+    "tags": [
+      "Tchaikovsky",
+      "Nutcracker",
+      "Sugar Plum Fairy",
+      "celesta",
+      "ballet",
+      "Christmas",
+      "public domain"
+    ],
+    "techniques": [
+      "single-note melody",
+      "position shifts",
+      "open strings"
+    ],
+    "learningGoals": [
+      "melody recognition",
+      "left-hand position awareness",
+      "timing",
+      "ear-guided recovery"
+    ]
+  },
+  "search": {
+    "aliases": [
+      "Sugar Plum Fairy",
+      "Dance of the Sugarplum Fairy"
+    ],
+    "facets": {
+      "category": "classical",
+      "era": "Romantic",
+      "sourceMedium": "orchestra with celesta",
+      "difficulty": "beginner",
+      "meter": "2/4",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "maxFret": 5,
+      "timingMethod": "mfiles orchestral score: 2/4, quarter=62; retained excerpt rhythm remains simplified",
+      "pinkyRequired": false,
+      "moods": [
+        "eerie",
+        "delicate",
+        "magical",
+        "playful",
+        "mysterious"
+      ],
+      "genres": [
+        "classical",
+        "ballet",
+        "romantic"
+      ],
+      "tags": [
+        "Tchaikovsky",
+        "Nutcracker",
+        "Sugar Plum Fairy",
+        "celesta",
+        "ballet",
+        "Christmas",
+        "public domain"
+      ],
+      "instrumentOptions": [
+        "celesta",
+        "guitar",
+        "piano",
+        "guitar-celesta",
+        "guitar-piano"
+      ],
+      "arrangementType": "melody-only",
+      "arrangedKey": "E minor",
+      "noteConfidence": "high",
+      "timingConfidence": "medium"
+    },
+    "text": "dance of the sugar plum fairy tchaikovsky — dance of the sugar plum fairy pyotr ilyich tchaikovsky classical romantic orchestra with celesta the nutcracker beginner 2/4 sugar plum fairy dance of the sugarplum fairy classical ballet romantic eerie delicate magical playful mysterious tchaikovsky nutcracker sugar plum fairy celesta ballet christmas public domain single-note melody position shifts open strings melody recognition left-hand position awareness timing ear-guided recovery"
+  },
+  "verification": {
+    "notes": {
+      "confidence": "high",
+      "method": "pitch sequence cross-checked against mfiles celesta score plus independent Singing Bell note-name transcription; three pitch-order/value errors corrected"
+    },
+    "timing": {
+      "confidence": "medium",
+      "method": "mfiles orchestral score fixes meter at 2/4 and quarter=62; retained Gallery excerpt still uses simplified note-value reductions rather than a complete celesta-part transcription"
+    },
+    "needsReview": true,
+    "notesAboutQuality": [
+      "The attached alternate HTML files were used as a visual design reference only; their note data was not trusted.",
+      "This is a simplified educational melody arrangement, not a complete score.",
+      "Practice mode remains the deliberately simplified nine-group guitar/celesta study; Full Rendition is a separate complete 18-part symbolic-score ingestion.",
+      "The vendored orchestral witness contains 52 linear 2/4 measures, 18 source parts, and 1,824 note events; source part/staff/voice identities are preserved."
+    ],
+    "sourceAlignment": {
+      "status": "melody-spans-corrected-global-tempo-verified-rhythm-simplified",
+      "primaryScore": {
+        "provider": "mfiles / Music Files Ltd",
+        "part": "Celesta",
+        "meter": "2/4",
+        "tempo": "quarter = 62",
+        "role": "main theme"
+      },
+      "independentPitchWitness": {
+        "provider": "Singing Bell",
+        "observedOpening": "G E G F# D# E D D D C# C# C# C C C B E C E B",
+        "use": "pitch-order corroboration only"
+      },
+      "corrections": [
+        "opening second bar: D# precedes E (previously reversed)",
+        "chromatic-answer selected span ends on D, not D#",
+        "return second bar: D# precedes E (previously reversed)"
+      ],
+      "caveat": "The arrangement intentionally skips source material and compresses rhythm; omission is represented as arrangement structure rather than treated as source-exact continuity."
+    },
+    "fullRendition": {
+      "status": "ingested-and-validated",
+      "fidelity": "transcription-derived",
+      "provider": "Boris Tarakanov Music Archive",
+      "vendoredPath": "data/sources/sugar-plum-fairy-orchestra.mxl",
+      "sourceBlobSha": "e70fbf02354ac003c613a19fe2e0443f10104aa3",
+      "measures": 52,
+      "sourceParts": 18,
+      "noteEvents": 1824,
+      "meter": "2/4",
+      "defaultBpm": 62,
+      "concertKey": "E minor",
+      "audioMix": "Per-family timbres, register compensation, track-level balancing, and modest orchestral panning are explicit rather than equal-gain defaults."
+    }
+  },
+  "sources": [
+    {
+      "label": "IMSLP — The Nutcracker, Op.71",
+      "url": "https://imslp.org/wiki/The_Nutcracker_(ballet),_Op.71_(Tchaikovsky,_Pyotr_Ilyich)",
+      "kind": "public-domain score reference"
+    },
+    {
+      "label": "mfiles — Sugar Plum Fairy orchestral score and Celesta part",
+      "url": "https://www.mfiles.co.uk/scores/Sugar-Plum-Fairy.htm",
+      "kind": "orchestral score, individual celesta part, MIDI and MP3 reference",
+      "evidence": "2/4, quarter=62, celesta carries the main theme, pitch/rhythm score witness"
+    },
+    {
+      "label": "Singing Bell — Dance of Sugar Plum Fairy note-name score",
+      "url": "https://www.singing-bell.com/wp-content/uploads/2021/11/Sugar-Plum-Fairy_Glockenspiel_Singing-Bell.pdf",
+      "kind": "secondary melody transcription",
+      "evidence": "independent note-name pitch-order corroboration"
+    },
+    {
+      "label": "Boris Tarakanov Music Archive — Dance of the Sugar Plum Fairy orchestral MXL",
+      "url": "https://notes.tarakanov.net/katalog/kompozitsii/tanets-fei-drazhe-iz-baleta-shchelkynchik/",
+      "kind": "downloadable compressed MusicXML orchestral transcription",
+      "evidence": "vendored source for the 18-part, 52-measure Full Rendition event graph"
+    }
+  ],
+  "rights": {
+    "composition": "public domain",
+    "arrangement": "original simplified educational arrangement",
+    "fullRendition": "composition is public domain; Full Rendition republishes normalized factual score events from an archived digital transcription with explicit provenance"
+  },
+  "presentation": {
+    "accent": "#d995ff",
+    "accentDark": "#d995ff",
+    "description": "A compact celesta-hook study paired with a complete 18-part orchestral Full Rendition."
+  },
+  "sections": [
+    {
+      "id": "hook",
+      "name": "The hook",
+      "description": "The celesta line your ear should recognize immediately.",
+      "measures": [
+        {
+          "label": "1",
+          "duration": 2,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "low",
+              "start": 0,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0.5,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "low",
+              "start": 0.75,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 1,
+              "duration": 1,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "2",
+          "duration": 2,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 4,
+              "midi": 63,
+              "position": "mid",
+              "start": 0,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0.5,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "mid",
+              "start": 1,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "mid",
+              "start": 1.25,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "mid",
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "3",
+          "duration": 2,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 2,
+              "midi": 61,
+              "position": "low",
+              "start": 0,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 2,
+              "midi": 61,
+              "position": "low",
+              "start": 0.25,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 2,
+              "midi": 61,
+              "position": "low",
+              "start": 0.5,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 1,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 1.25,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "name": "Chromatic answer",
+      "description": "Repeated semitone figures and the higher response.",
+      "measures": [
+        {
+          "label": "4",
+          "duration": 2,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 0,
+              "midi": 59,
+              "position": "open",
+              "start": 0,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0.25,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 0.5,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 1,
+              "duration": 0.5,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 0,
+              "midi": 59,
+              "position": "open",
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "5",
+          "duration": 2,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 0,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 0.25,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 0.5,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 1,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 1.25,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "6",
+          "duration": 2,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 4,
+              "midi": 63,
+              "position": "mid",
+              "start": 0,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 0.25,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 5,
+              "midi": 64,
+              "position": "mid",
+              "start": 0.5,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 1,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 1.25,
+              "duration": 0.75,
+              "anchor": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "name": "Return + short ending",
+      "description": "A reprise of the hook, then a clean short-cut ending.",
+      "measures": [
+        {
+          "label": "7",
+          "duration": 2,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "low",
+              "start": 0,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0.5,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "low",
+              "start": 0.75,
+              "duration": 0.25,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 1,
+              "duration": 1,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "8",
+          "duration": 2,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 4,
+              "midi": 63,
+              "position": "mid",
+              "start": 0,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0.5,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "mid",
+              "start": 1,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "mid",
+              "start": 1.25,
+              "duration": 0.25,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "mid",
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "9",
+          "duration": 2,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "sections": 3,
+    "measuresOrPracticeGroups": 9,
+    "notes": 41,
+    "uniqueMidiPitches": 8,
+    "minFret": 0,
+    "maxFret": 5,
+    "openStringNotes": 12,
+    "anchorNotes": 29,
+    "durationUnits": 18,
+    "estimatedSecondsAtDefaultTempo": 17.4
+  }
+}
