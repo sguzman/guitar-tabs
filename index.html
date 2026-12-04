@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Interactive six-string guitar tablature and practice library.">
+<title>Guitar Tabs — Practice Library</title>
+<link rel="stylesheet" href="./assets/css/site.css">
+</head>
+<body>
+<main class="shell">
+  <nav class="topnav">
+    <a class="brand" href="./">Guitar <span>Tabs</span></a>
+    <div class="navlinks">
+      <a class="button" href="https://github.com/sguzman/guitar-tabs" target="_blank" rel="noreferrer">GitHub</a>
+      <a class="button" href="./data/manifest.json" target="_blank">Song manifest</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="eyebrow">Six strings · one melody at a time</div>
+    <h1>Guitar Tabs</h1>
+    <p class="lede">A dedicated guitar practice library. Explore color-coded fret positions, isolate sections, slow down melodies, and audition individual notes. Arrangements include short and provisional practice excerpts; inspect the confidence and source notes.</p>
+    <div class="badges"><span class="badge">Six-string tablature</span><span class="badge">Color-coded frets</span><span class="badge">Section looping</span><span class="badge">Adjustable tempo</span></div>
+  </header>
+
+  <section class="card catalog-tools">
+    <div class="searchrow">
+      <label class="searchbox" aria-label="Search songs">
+        <span>⌕</span>
+        <input id="q" type="search" placeholder="Search title, composer, franchise, mood, genre, technique, era, key…">
+      </label>
+      <select id="sort" aria-label="Sort">
+        <option value="title">Sort: title</option>
+        <option value="composer">Sort: composer</option>
+        <option value="difficulty">Sort: easiest</option>
+        <option value="tempo">Sort: tempo</option>
+        <option value="maxFret">Sort: max fret</option>
+      </select>
+      
+      <button id="clear" type="button">Clear filters</button>
+    </div>
+
+    <div class="filters">
+      <div class="filter"><label>Category<select id="category"></select></label></div>
+      <div class="filter"><label>Era<select id="era"></select></label></div>
+      <div class="filter"><label>Source<select id="sourceMedium"></select></label></div>
+      <div class="filter"><label>Difficulty<select id="difficulty"></select></label></div>
+      <div class="filter"><label>Meter<select id="meter"></select></label></div>
+      <div class="filter"><label>Composer<select id="composer"></select></label></div>
+      <div class="filter"><label>Timing confidence<select id="timingConfidence"></select></label></div>
+      <div class="filter"><label>Maximum fret<select id="maxFret"><option value="">Any</option><option value="3">≤ 3</option><option value="5">≤ 5</option><option value="8">≤ 8</option><option value="10">≤ 10</option></select></label></div>
+    </div>
+  </section>
+
+  <div class="resultbar"><span id="resultCount">Loading…</span><span>All guitar practice arrangements are listed.</span></div>
+  <section id="songGrid" class="song-grid" aria-live="polite"></section>
+
+  <footer class="footer">
+    <span>Data-driven static site · each song lives in <code>data/songs/*.json</code>.</span>
+    <span>Designed for easy iteration: add JSON, not another one-off app.</span>
+  </footer>
+</main>
+<script type="module" src="./assets/js/catalog.js"></script>
+</body>
+</html>

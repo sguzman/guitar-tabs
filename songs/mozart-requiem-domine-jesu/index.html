@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Interactive guitar tablature">
+<meta property="og:title" content="Guitar tabs">
+<meta property="og:description" content="Interactive guitar tablature">
+<meta property="og:type" content="music.song">
+<title>Guitar Tabs</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+
+</head>
+<body data-song="mozart-requiem-domine-jesu" data-root="../..">
+<main class="shell">
+  <nav class="topnav">
+    <a class="brand" href="../../">Guitar <span>Tabs</span></a>
+    <div class="navlinks">
+      <a id="jsonLink" class="button" target="_blank">Raw JSON</a>
+      <a id="repoLink" class="button" target="_blank" rel="noreferrer">GitHub source</a>
+    </div>
+  </nav>
+
+  <header class="song-hero">
+    <div>
+      <div id="eyebrow" class="eyebrow"></div>
+      <h1 id="title">Guitar tabs</h1>
+      <div id="subtitle" class="song-sub"></div>
+      <div id="badges" class="badges"></div>
+    </div>
+    <div class="hero-actions"><a class="button" href="../../">← Library</a></div>
+  </header>
+
+  <section class="card controls">
+    <button id="play" class="primary">▶ Play</button>
+    <button id="pause">Ⅱ Pause</button>
+    <button id="stop">■ Stop</button>
+    <label class="range">Tempo <input id="tempo" type="range"><b id="tempoOut">—</b></label>
+    <label class="range">Ring <input id="gate" type="range" min="35" max="105" value="86"><b id="gateOut">86%</b></label>
+    <select id="instrument" aria-label="Instrument"></select>
+    <button id="loop">↻ Loop</button>
+    <button id="midi" hidden>⇩ MIDI</button>
+  </section>
+
+  <p class="practice-caption">Guitar tablature · click any fret to audition · choose a section to loop.</p>
+
+  <div id="sectionButtons" class="section-buttons"></div>
+
+  <div class="statusline">
+    <label id="salvageWrap" class="toggle-control"><input id="salvage" type="checkbox"> ★ Salvage notes only</label>
+    <label id="followWrap" class="toggle-control" hidden><input id="followCursor" type="checkbox" checked> Track cursor</label>
+    <span id="status">Loading…</span>
+    <div class="progress"><div id="progress"></div></div>
+    <span id="counter">0 / 0</span>
+  </div>
+
+  <section id="tabs" class="card tab-wrap"></section>
+
+  <div id="helpText" class="card help"></div>
+
+  <details class="card metadata">
+    <summary>Rich metadata & provenance</summary>
+    <div id="metaGrid" class="meta-grid"></div>
+    <p id="qualityNote" class="muted small"></p>
+    <ul id="sourceList" class="source-list"></ul>
+  </details>
+
+  <footer class="footer">
+    <span>Guitar practice arrangements · original confidence and provenance retained.</span>
+    <span><a href="../../data/song.schema.json" target="_blank">JSON schema</a></span>
+  </footer>
+</main>
+<script type="module" src="../../assets/js/song-page.js"></script>
+</body>
+</html>

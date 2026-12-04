@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "1.0.0",
+  "songs": {
+    "astral-observatory": {
+      "status": "global-tempo-meter-verified-event-alignment-pending",
+      "musical": {
+        "meter": "4/4",
+        "tempoUnit": "quarter note",
+        "unitsPerQuarter": 1,
+        "defaultBpm": 92,
+        "bpmRange": [
+          55,
+          120
+        ]
+      },
+      "verification": {
+        "timing": {
+          "confidence": "low",
+          "method": "lead-sheet tempo verified; note durations still require bar-by-bar replacement"
+        },
+        "needsReview": true
+      },
+      "source": {
+        "label": "VGLeadSheets — Astral Observatory",
+        "url": "https://www.vgleadsheets.com/assets/sheets/Bb/The%20Legend%20of%20Zelda%20-%20Majora%27s%20Mask%20-%20Astral%20Observatory.pdf",
+        "kind": "lead-sheet score reference"
+      },
+      "notes": "The public song now uses the verified 4/4 and quarter=92 transport metadata. Its 52-unit event grid remains a deliberately unpromoted practice approximation until score/MIDI event alignment is completed."
+    },
+    "chopin-nocturne": {
+      "status": "opening-source-aligned-later-simplified",
+      "musical": {
+        "meter": "12/8",
+        "tempoUnit": "quarter-note equivalent (score marks eighth note = 132)",
+        "unitsPerQuarter": 2,
+        "defaultBpm": 66,
+        "bpmRange": [
+          40,
+          90
+        ]
+      },
+      "verification": {
+        "timing": {
+          "confidence": "medium",
+          "method": "Mutopia LilyPond alignment: pickup through measure 4 source-aligned; measure 1 tie and measure 4 subdivisions/rest corrected; later ornamented measures remain simplified"
+        },
+        "needsReview": true,
+        "sourceAlignment": {
+          "repository": "MutopiaProject/MutopiaProject",
+          "commit": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+          "path": "ftp/ChopinFF/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.ly",
+          "blobSha": "2c7730d05dd0c4949abb6a39829fc306c93d2ba4",
+          "exactScope": [
+            "pickup",
+            "measure 1",
+            "measure 2",
+            "measure 3",
+            "measure 4"
+          ]
+        }
+      },
+      "source": {
+        "label": "Mutopia — Chopin Nocturne Op. 9 No. 2",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590",
+        "kind": "engraved score and MIDI reference"
+      },
+      "notes": "12/8 with score mark eighth=132 maps to quarter-equivalent BPM 66 at unitsPerQuarter=2. The opening is now source-aligned; later ornament-dense material remains an explicit reduction."
+    },
+    "genshin-main-theme": {
+      "status": "primary-audio-identified-symbolic-crosscheck-pending",
+      "verification": {
+        "timing": {
+          "confidence": "medium",
+          "method": "secondary timestamp transcription normalized at quarter=80; all 13 stored group durations reconstruct source durationMs within 0.00000025 s; official/licensed symbolic event alignment remains pending"
+        },
+        "needsReview": true,
+        "sourceAlignment": {
+          "status": "timestamp-reconstruction-verified-symbolic-note-alignment-pending",
+          "normalizationBpm": 80,
+          "groupsChecked": 13,
+          "maximumGroupDurationReconstructionErrorSeconds": 2.5e-7
+        }
+      },
+      "sources": [
+        {
+          "label": "Official released recording — Yu-Peng Chen / HOYO-MiX",
+          "url": "https://www.youtube.com/watch?v=EEYMlUVKmyE",
+          "kind": "official audio"
+        },
+        {
+          "label": "theartthatran full-score transcription",
+          "url": "https://theartthatran.wordpress.com/wp-content/uploads/2020/12/genshin-impact-main-theme.pdf",
+          "kind": "secondary full-score transcription",
+          "claims": [
+            "3/4",
+            "quarter note = 80",
+            "two-sharp key signature"
+          ]
+        },
+        {
+          "label": "Musicnotes KimBo Signature Artist arrangement",
+          "url": "https://www.musicnotes.com/sheetmusic/kimbo/genshin-impact-main-theme/MN0223117",
+          "kind": "secondary licensed arrangement",
+          "claims": [
+            "D major",
+            "quarter note = 82"
+          ]
+        }
+      ],
+      "notes": "80 BPM is preserved because it is the normalization that reconstructs the stored timestamp source; it is not promoted as an official metronome mark. Musicnotes Signature Artist arrangements around 82 BPM are corroborative."
+    },
+    "sugar-plum-fairy": {
+      "status": "melody-spans-corrected-global-tempo-verified-rhythm-simplified",
+      "musical": {
+        "meter": "2/4",
+        "tempoUnit": "quarter note",
+        "unitsPerQuarter": 1,
+        "defaultBpm": 62,
+        "bpmRange": [
+          45,
+          100
+        ]
+      },
+      "verification": {
+        "timing": {
+          "confidence": "medium",
+          "method": "mfiles orchestral score fixes 2/4 and quarter=62; Gallery note-value reductions remain simplified"
+        },
+        "notes": {
+          "confidence": "high",
+          "method": "mfiles celesta score plus independent Singing Bell note-name pitch sequence; three pitch errors corrected"
+        },
+        "needsReview": true
+      },
+      "source": {
+        "label": "mfiles — Dance of the Sugar Plum Fairy orchestral score",
+        "url": "https://www.mfiles.co.uk/scores/Sugar-Plum-Fairy.htm",
+        "kind": "orchestral score and MIDI reference"
+      },
+      "notes": "Public song now uses quarter=62 and E minor. Known pitch errors were corrected: D#/E order in the opening and return, plus D rather than D# at the selected chromatic-answer close. Rhythm remains explicitly reduced."
+    },
+    "canon-in-d": {
+      "status": "source-aligned-corrected",
+      "verification": {
+        "notes": {
+          "confidence": "high"
+        },
+        "timing": {
+          "confidence": "high",
+          "method": "Mutopia violin I LilyPond alignment; 48 source-matching notes corrected from uniform 2x duration inflation"
+        },
+        "needsReview": false,
+        "sourceAlignment": {
+          "provider": "Mutopia Project",
+          "sourceId": "Mutopia-2015/09/02-2047",
+          "repository": "MutopiaProject/MutopiaProject",
+          "commit": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+          "path": "ftp/PachelbelJ/Canon_per_3_Violini_e_Basso/Canon_per_3_Violini_e_Basso-lys/violin_common.ily",
+          "blobSha": "a98c87c5c14132edc3ff86d10c4088b5f08298f1",
+          "alignedNotes": 48,
+          "totalArrangementNotes": 49
+        }
+      },
+      "source": {
+        "label": "Mutopia — Canon per 3 Violini e Basso",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047",
+        "kind": "CC BY 4.0 LilyPond score reference"
+      },
+      "notes": "Opening 8 notes, flowing 16-note passage, and 24-note flourish match contiguous source pitch-class sequences. Their prior Gallery durations were exactly 2x the source note values. Final D remains a simplified arrangement cadence."
+    },
+    "schubert-serenade": {
+      "status": "retained-excerpt-source-aligned",
+      "musical": {
+        "meter": "3/4",
+        "tempoUnit": "quarter note",
+        "unitsPerQuarter": 1,
+        "defaultBpm": 90,
+        "bpmRange": [
+          45,
+          120
+        ]
+      },
+      "verification": {
+        "notes": {
+          "confidence": "high"
+        },
+        "timing": {
+          "confidence": "high",
+          "method": "OpenScore/Lieder CC0 vocal-staff alignment; all eight retained Gallery groups match source pitch class and duration"
+        },
+        "needsReview": false,
+        "sourceAlignment": {
+          "repository": "OpenScore/Lieder",
+          "commit": "38c5db510224d9facdc4b08d741fc788cfb58ea8",
+          "path": "scores/Schubert,_Franz/Schwanengesang,_D.957/04_Ständchen/lc5004835.mscx",
+          "blobSha": "fa6bb74dfa79d0df24ba6e60c9039b53b96dd005",
+          "sourceMeasures": [
+            5,
+            6,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14
+          ],
+          "caveat": "Numeric transport BPM remains an application practice choice; source tempo wording is Mässig."
+        }
+      },
+      "source": {
+        "label": "OpenScore/Lieder — Ständchen D.957 No.4",
+        "url": "https://github.com/OpenScore/Lieder/tree/38c5db510224d9facdc4b08d741fc788cfb58ea8/scores/Schubert,_Franz/Schwanengesang,_D.957/04_St%C3%A4ndchen",
+        "kind": "CC0 machine-readable score transcribed from IMSLP #60828"
+      },
+      "notes": "The previous custom cadence was removed. The retained eight-group excerpt is now fully source-aligned in pitch class and notated duration, with octave lowering only for guitar range."
+    }
+  }
+}
