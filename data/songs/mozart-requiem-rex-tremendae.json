@@ -1,0 +1,385 @@
+{
+  "$schema": "../song.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "mozart-requiem-rex-tremendae",
+  "slug": "mozart-requiem-rex-tremendae",
+  "identity": {
+    "title": "Rex tremendae from Requiem, K.626",
+    "displayTitle": "Mozart — Rex tremendae",
+    "shortTitle": "Rex tremendae",
+    "composer": {
+      "name": "Wolfgang Amadeus Mozart"
+    },
+    "aliases": [
+      "Rex tremendae majestatis",
+      "Requiem Rex tremendae",
+      "K.626 Rex tremendae"
+    ],
+    "catalogue": "K.626"
+  },
+  "origin": {
+    "category": "classical",
+    "era": "Classical",
+    "year": 1791,
+    "sourceMedium": "SATB choir and orchestra",
+    "franchise": null,
+    "originalKey": "G minor",
+    "originalInstrumentation": "SATB choir, basset horns, bassoons, trumpets in D, trombones, timpani and strings"
+  },
+  "arrangement": {
+    "name": "Opening bass proclamation",
+    "type": "melody-only",
+    "targetInstrument": "steel-string acoustic guitar",
+    "tuning": {
+      "name": "Standard tuning",
+      "strings": [
+        "E2",
+        "A2",
+        "D3",
+        "G3",
+        "B3",
+        "E4"
+      ]
+    },
+    "arrangedKey": "G minor",
+    "difficulty": {
+      "label": "beginner",
+      "rating": 2,
+      "scale": 5
+    },
+    "fretRange": {
+      "min": 0,
+      "max": 4
+    },
+    "stringsUsed": [
+      "G",
+      "B"
+    ],
+    "handPositions": {
+      "low": {
+        "label": "Frets 1–3",
+        "frets": [
+          1,
+          3
+        ],
+        "color": "#4765ff"
+      },
+      "mid": {
+        "label": "Frets 3–5",
+        "frets": [
+          3,
+          5
+        ],
+        "color": "#1fa874"
+      },
+      "upper": {
+        "label": "Frets 6–8",
+        "frets": [
+          6,
+          8
+        ],
+        "color": "#ad6ce7"
+      },
+      "high": {
+        "label": "Frets 8–10",
+        "frets": [
+          8,
+          10
+        ],
+        "color": "#e0704f"
+      },
+      "open": {
+        "label": "Open string",
+        "frets": [
+          0,
+          0
+        ],
+        "color": "#d8dee9"
+      }
+    },
+    "pinkyRequired": true,
+    "simplificationGoals": [
+      "isolate the opening Bass proclamation from the corrected movement boundary",
+      "preserve source pitch and rhythm exactly",
+      "leave the complete SATB/orchestral Full Rendition untouched"
+    ]
+  },
+  "musical": {
+    "meter": "4/4",
+    "tempoUnit": "quarter note",
+    "unitsPerQuarter": 1,
+    "defaultBpm": 78,
+    "bpmRange": [
+      20,
+      240
+    ]
+  },
+  "playback": {
+    "defaultInstrument": "guitar",
+    "instrumentOptions": [
+      "guitar",
+      "piano",
+      "both"
+    ],
+    "gatePercent": 94,
+    "webAudio": true,
+    "midiExport": true,
+    "sectionLooping": true,
+    "synchronizedHighlighting": true,
+    "salvageMode": true
+  },
+  "taxonomy": {
+    "genres": [
+      "classical",
+      "requiem",
+      "choral",
+      "orchestral",
+      "sacred"
+    ],
+    "moods": [
+      "majestic",
+      "terrifying",
+      "supplicatory",
+      "dramatic"
+    ],
+    "tags": [
+      "Mozart",
+      "Rex tremendae",
+      "Requiem",
+      "K.626",
+      "SATB",
+      "public domain",
+      "Full Rendition"
+    ],
+    "techniques": [
+      "single-note melody",
+      "octave folding"
+    ],
+    "learningGoals": [
+      "attack timing",
+      "declamatory phrasing",
+      "choral-line hearing"
+    ]
+  },
+  "verification": {
+    "notes": {
+      "confidence": "high"
+    },
+    "timing": {
+      "confidence": "high",
+      "method": "Practice line taken directly from the corrected Bass source track at movement quarter-units 9-25; Full Rendition is the exact q932-q1020 / source-measure 234-255 slice."
+    },
+    "needsReview": true,
+    "notesAboutQuality": [
+      "Boundary QA corrected the earlier wrapper: Rex tremendae begins at q932 and ends at q1020, exactly 22 measures of 4/4.",
+      "Full Rendition contains 2,040 note events across all 21 retained source tracks.",
+      "Four generic Piano source tracks align by range with SATB and are relabeled Soprano, Alto, Tenor and Bass without changing notes.",
+      "Source alternate B-flat clarinet layers are preserved and explicitly labeled."
+    ],
+    "sourceAlignment": {
+      "status": "source-midi-derived-measure-slice",
+      "provider": "ScoreBase / PDMX",
+      "sourceSha256": "1038607471605b6efac999226c723f5f85804034345df2911380cbcb756f2f9b",
+      "fullArtifact": "data/ingested/mozart-requiem-rex-tremendae.full.json",
+      "sourceFacts": [
+        "MIDI format 1",
+        "480 ticks per quarter",
+        "source measures 234-255 inclusive",
+        "22 movement measures",
+        "21 retained note-bearing tracks",
+        "2,040 note events",
+        "SATB plus full tutti orchestra"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "ScoreBase / PDMX — Mozart Requiem opening movements",
+      "url": "https://scorebase.org/scores/74361",
+      "kind": "complete public-domain symbolic score (MIDI/MXL/PDF)",
+      "license": "Public-domain score; PDMX dataset attribution",
+      "evidence": "Rex tremendae extracted as source measures 231-252; 22-measure result matches independent movement length."
+    },
+    {
+      "label": "New Mozart Edition — Requiem, traditional Süssmayr completion",
+      "url": "https://dme.mozarteum.at/DME/nma/nma_toc.php?l=2&vsep=14",
+      "kind": "scholarly score reference",
+      "license": "reference",
+      "evidence": "Movement-order cross-check."
+    }
+  ],
+  "rights": {
+    "composition": "public domain",
+    "source": "PDMX conflict-free public-domain score witness with dataset attribution retained",
+    "arrangement": "educational soprano-line derivative from public-domain source"
+  },
+  "presentation": {
+    "accent": "#7a4448",
+    "accentDark": "#47262b",
+    "description": "The terrifying royal proclamation of Rex tremendae, backed by the complete 22-measure SATB and orchestral movement."
+  },
+  "sections": [
+    {
+      "id": "opening-bass-proclamation",
+      "name": "Opening bass proclamation",
+      "description": "Opening Bass source phrase from corrected movement quarter-units 9-25, shifted to Practice start 0.",
+      "measures": [
+        {
+          "label": "M1",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "position": "open",
+              "midi": 55,
+              "start": 0,
+              "duration": 0.947916667,
+              "anchor": true,
+              "sourceMidi": 55,
+              "octaveFoldSemitones": 0
+            }
+          ]
+        },
+        {
+          "label": "M2",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 4,
+              "position": "mid",
+              "midi": 63,
+              "start": 0,
+              "duration": 0.947916667,
+              "anchor": true,
+              "sourceMidi": 63,
+              "octaveFoldSemitones": 0
+            }
+          ]
+        },
+        {
+          "label": "M3",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "position": "low",
+              "midi": 60,
+              "start": 0,
+              "duration": 0.947916667,
+              "anchor": true,
+              "sourceMidi": 60,
+              "octaveFoldSemitones": 0
+            }
+          ]
+        },
+        {
+          "label": "M4",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "position": "low",
+              "midi": 62,
+              "start": 0,
+              "duration": 0.710416667,
+              "anchor": true,
+              "sourceMidi": 62,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "position": "low",
+              "midi": 62,
+              "start": 0.75,
+              "duration": 0.235416667,
+              "anchor": true,
+              "sourceMidi": 62,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 3,
+              "position": "low",
+              "midi": 58,
+              "start": 1,
+              "duration": 0.710416667,
+              "anchor": true,
+              "sourceMidi": 58,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 3,
+              "position": "low",
+              "midi": 58,
+              "start": 1.75,
+              "duration": 0.235416667,
+              "anchor": true,
+              "sourceMidi": 58,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "position": "open",
+              "midi": 55,
+              "start": 2,
+              "duration": 0.710416667,
+              "anchor": true,
+              "sourceMidi": 55,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "position": "open",
+              "midi": 55,
+              "start": 2.75,
+              "duration": 0.235416667,
+              "anchor": true,
+              "sourceMidi": 55,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "position": "low",
+              "midi": 62,
+              "start": 3,
+              "duration": 0.472916667,
+              "anchor": true,
+              "sourceMidi": 62,
+              "octaveFoldSemitones": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {}
+}

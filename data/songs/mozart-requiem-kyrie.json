@@ -1,0 +1,574 @@
+{
+  "$schema": "../song.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "mozart-requiem-kyrie",
+  "slug": "mozart-requiem-kyrie",
+  "identity": {
+    "title": "Kyrie from Requiem, K.626",
+    "displayTitle": "Mozart — Kyrie",
+    "shortTitle": "Kyrie",
+    "composer": {
+      "name": "Wolfgang Amadeus Mozart"
+    },
+    "aliases": [
+      "Kyrie eleison",
+      "Requiem Kyrie",
+      "K.626 Kyrie"
+    ],
+    "catalogue": "K.626"
+  },
+  "origin": {
+    "category": "classical",
+    "era": "Classical",
+    "year": 1791,
+    "sourceMedium": "SATB choir and orchestra",
+    "franchise": null,
+    "originalKey": "D minor",
+    "originalInstrumentation": "SATB choir, basset horns, bassoons, trumpets in D, timpani, trombones, strings and organ/continuo"
+  },
+  "arrangement": {
+    "name": "Opening bass fugue subject",
+    "type": "melody-only",
+    "targetInstrument": "steel-string acoustic guitar",
+    "tuning": {
+      "name": "Standard tuning",
+      "strings": [
+        "E2",
+        "A2",
+        "D3",
+        "G3",
+        "B3",
+        "E4"
+      ]
+    },
+    "arrangedKey": "D minor",
+    "difficulty": {
+      "label": "intermediate-beginner",
+      "rating": 3,
+      "scale": 5
+    },
+    "fretRange": {
+      "min": 0,
+      "max": 4
+    },
+    "stringsUsed": [
+      "A",
+      "D",
+      "G"
+    ],
+    "handPositions": {
+      "low": {
+        "label": "Frets 1–3",
+        "frets": [
+          1,
+          3
+        ],
+        "color": "#4765ff"
+      },
+      "mid": {
+        "label": "Frets 3–5",
+        "frets": [
+          3,
+          5
+        ],
+        "color": "#1fa874"
+      },
+      "upper": {
+        "label": "Frets 6–8",
+        "frets": [
+          6,
+          8
+        ],
+        "color": "#ad6ce7"
+      },
+      "high": {
+        "label": "Frets 8–10",
+        "frets": [
+          8,
+          10
+        ],
+        "color": "#e0704f"
+      },
+      "open": {
+        "label": "Open string",
+        "frets": [
+          0,
+          0
+        ],
+        "color": "#d8dee9"
+      }
+    },
+    "pinkyRequired": true,
+    "simplificationGoals": [
+      "isolate the opening bass fugue subject as a compact Practice study",
+      "preserve source rhythm and pitch exactly",
+      "leave the complete SATB/orchestral Full Rendition untouched"
+    ]
+  },
+  "musical": {
+    "meter": "4/4",
+    "tempoUnit": "quarter note",
+    "unitsPerQuarter": 1,
+    "defaultBpm": 73,
+    "bpmRange": [
+      30,
+      240
+    ]
+  },
+  "playback": {
+    "defaultInstrument": "guitar",
+    "instrumentOptions": [
+      "guitar",
+      "piano",
+      "both"
+    ],
+    "gatePercent": 94,
+    "webAudio": true,
+    "midiExport": true,
+    "sectionLooping": true,
+    "synchronizedHighlighting": true,
+    "salvageMode": true
+  },
+  "taxonomy": {
+    "genres": [
+      "classical",
+      "requiem",
+      "choral",
+      "orchestral",
+      "sacred",
+      "fugue"
+    ],
+    "moods": [
+      "urgent",
+      "dark",
+      "contrapuntal",
+      "dramatic"
+    ],
+    "tags": [
+      "Mozart",
+      "Kyrie",
+      "Requiem",
+      "K.626",
+      "double fugue",
+      "public domain",
+      "Full Rendition"
+    ],
+    "techniques": [
+      "single-note melody",
+      "fugue subject"
+    ],
+    "learningGoals": [
+      "fugal subject recognition",
+      "rhythmic articulation",
+      "position shifts"
+    ]
+  },
+  "verification": {
+    "notes": {
+      "confidence": "high"
+    },
+    "timing": {
+      "confidence": "high",
+      "method": "Practice line taken directly from the opening Basso source-MIDI track at quarter-units 0–16; Full Rendition preserves all 16 source tracks and the complete note graph."
+    },
+    "needsReview": true,
+    "notesAboutQuality": [
+      "Practice isolates the opening bass fugue subject across four 4/4 measures with no octave folding.",
+      "Full Rendition contains 6,461 note events across 16 source tracks from a 16-track Type-1 MIDI source.",
+      "Track display names, instrument assignments, levels and stereo positions are normalized from source part names; no note events are removed."
+    ],
+    "sourceAlignment": {
+      "status": "source-midi-derived",
+      "provider": "ScoreBase / PDMX",
+      "sourceSha256": "b5fd2b3218f1d67fab5bca2e6bd26c385059e4474bda21b8dab58222eff74c66",
+      "fullArtifact": "data/ingested/mozart-requiem-kyrie.full.json",
+      "sourceFacts": [
+        "MIDI format 1",
+        "480 ticks per quarter",
+        "4/4",
+        "52 measures",
+        "16 source tracks",
+        "6,461 note events",
+        "SATB plus orchestra and organ"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "ScoreBase / PDMX — Mozart Requiem Kyrie",
+      "url": "https://scorebase.org/scores/93746",
+      "kind": "complete public-domain symbolic score (MIDI/MXL/PDF)",
+      "license": "Public-domain score; PDMX dataset attribution",
+      "evidence": "D-minor, 4/4, 52-measure, 16-part SATB/orchestral witness imported by ScoreBase from PDMX's no_license_conflict subset."
+    }
+  ],
+  "rights": {
+    "composition": "public domain",
+    "source": "PDMX conflict-free public-domain score witness with dataset attribution retained",
+    "arrangement": "educational opening-bass-subject derivative from public-domain source"
+  },
+  "presentation": {
+    "accent": "#71535d",
+    "accentDark": "#432f38",
+    "description": "Mozart's dense double-fugue Kyrie: the opening bass subject as a compact Practice study backed by the complete 16-track choral/orchestral Full Rendition."
+  },
+  "sections": [
+    {
+      "id": "opening-bass-subject",
+      "name": "Opening bass fugue subject",
+      "description": "Opening Basso source line from quarter-units 0–16.",
+      "measures": [
+        {
+          "label": "M1",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 2,
+              "position": "low",
+              "midi": 57,
+              "start": 0,
+              "duration": 1.5,
+              "anchor": true,
+              "sourceMidi": 57,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 2,
+              "position": "low",
+              "midi": 57,
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 57,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 3,
+              "position": "low",
+              "midi": 53,
+              "start": 2,
+              "duration": 1,
+              "anchor": true,
+              "sourceMidi": 53,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 3,
+              "position": "low",
+              "midi": 58,
+              "start": 3,
+              "duration": 1,
+              "anchor": true,
+              "sourceMidi": 58,
+              "octaveFoldSemitones": 0
+            }
+          ]
+        },
+        {
+          "label": "M2",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "A",
+              "stringIndex": 4,
+              "fret": 4,
+              "position": "mid",
+              "midi": 49,
+              "start": 0,
+              "duration": 1.5,
+              "anchor": true,
+              "sourceMidi": 49,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "A",
+              "stringIndex": 4,
+              "fret": 4,
+              "position": "mid",
+              "midi": 49,
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 49,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 0,
+              "position": "open",
+              "midi": 50,
+              "start": 2,
+              "duration": 1,
+              "anchor": true,
+              "sourceMidi": 50,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 0,
+              "position": "open",
+              "midi": 50,
+              "start": 3.5,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 50,
+              "octaveFoldSemitones": 0
+            }
+          ]
+        },
+        {
+          "label": "M3",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 2,
+              "position": "low",
+              "midi": 52,
+              "start": 0,
+              "duration": 1.5,
+              "anchor": true,
+              "sourceMidi": 52,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 0,
+              "position": "open",
+              "midi": 50,
+              "start": 1.5,
+              "duration": 0.25,
+              "anchor": true,
+              "sourceMidi": 50,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 2,
+              "position": "low",
+              "midi": 52,
+              "start": 1.75,
+              "duration": 0.25,
+              "anchor": true,
+              "sourceMidi": 52,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 3,
+              "position": "low",
+              "midi": 53,
+              "start": 2,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 53,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 2,
+              "position": "low",
+              "midi": 52,
+              "start": 2.5,
+              "duration": 0.25,
+              "anchor": true,
+              "sourceMidi": 52,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 3,
+              "position": "low",
+              "midi": 53,
+              "start": 2.75,
+              "duration": 0.25,
+              "anchor": true,
+              "sourceMidi": 53,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "position": "open",
+              "midi": 55,
+              "start": 3,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 55,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 3,
+              "position": "low",
+              "midi": 53,
+              "start": 3.5,
+              "duration": 0.25,
+              "anchor": true,
+              "sourceMidi": 53,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "position": "open",
+              "midi": 55,
+              "start": 3.75,
+              "duration": 0.25,
+              "anchor": true,
+              "sourceMidi": 55,
+              "octaveFoldSemitones": 0
+            }
+          ]
+        },
+        {
+          "label": "M4",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 2,
+              "position": "low",
+              "midi": 57,
+              "start": 0,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 57,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "position": "open",
+              "midi": 55,
+              "start": 0.5,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 55,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 3,
+              "position": "low",
+              "midi": 53,
+              "start": 1,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 53,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 2,
+              "position": "low",
+              "midi": 52,
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 52,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 0,
+              "position": "open",
+              "midi": 50,
+              "start": 2,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 50,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "A",
+              "stringIndex": 4,
+              "fret": 3,
+              "position": "low",
+              "midi": 48,
+              "start": 2.5,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 48,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "A",
+              "stringIndex": 4,
+              "fret": 2,
+              "position": "low",
+              "midi": 47,
+              "start": 3,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 47,
+              "octaveFoldSemitones": 0
+            },
+            {
+              "type": "note",
+              "string": "D",
+              "stringIndex": 3,
+              "fret": 2,
+              "position": "low",
+              "midi": 52,
+              "start": 3.5,
+              "duration": 0.5,
+              "anchor": true,
+              "sourceMidi": 52,
+              "octaveFoldSemitones": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {}
+}
