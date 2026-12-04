@@ -1,0 +1,673 @@
+{
+  "$schema": "../song.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "astral-observatory",
+  "slug": "astral-observatory",
+  "identity": {
+    "title": "Astral Observatory",
+    "displayTitle": "Astral Observatory",
+    "shortTitle": "Astral Observatory",
+    "composer": {
+      "name": "Koji Kondo"
+    },
+    "aliases": [
+      "Astral Observatory Theme",
+      "Astronomical Observatory"
+    ],
+    "catalogue": null
+  },
+  "origin": {
+    "category": "video game music",
+    "era": "Modern",
+    "year": 2000,
+    "sourceMedium": "video game soundtrack",
+    "franchise": "The Legend of Zelda: Majora's Mask",
+    "originalKey": null,
+    "originalInstrumentation": "game soundtrack ensemble"
+  },
+  "arrangement": {
+    "name": "Beginner melodic spine",
+    "type": "melody-only",
+    "targetInstrument": "steel-string acoustic guitar",
+    "tuning": {
+      "name": "Standard tuning",
+      "strings": [
+        "E2",
+        "A2",
+        "D3",
+        "G3",
+        "B3",
+        "E4"
+      ]
+    },
+    "arrangedKey": null,
+    "difficulty": {
+      "label": "beginner",
+      "rating": 1,
+      "scale": 5
+    },
+    "fretRange": {
+      "min": 0,
+      "max": 5
+    },
+    "stringsUsed": [
+      "e",
+      "B",
+      "G"
+    ],
+    "handPositions": {
+      "low": {
+        "label": "Frets 1–3",
+        "frets": [
+          1,
+          3
+        ],
+        "color": "#4765ff"
+      },
+      "mid": {
+        "label": "Frets 3–5",
+        "frets": [
+          3,
+          5
+        ],
+        "color": "#1fa874"
+      },
+      "upper": {
+        "label": "Frets 6–8",
+        "frets": [
+          6,
+          8
+        ],
+        "color": "#ad6ce7"
+      },
+      "high": {
+        "label": "Frets 8–10",
+        "frets": [
+          8,
+          10
+        ],
+        "color": "#e0704f"
+      },
+      "open": {
+        "label": "Open string",
+        "frets": [
+          0,
+          0
+        ],
+        "color": "#d8dee9"
+      }
+    },
+    "pinkyRequired": false,
+    "simplificationGoals": [
+      "preserve the recognizable melodic contour",
+      "prioritize anchor notes that let the ear recover the tune",
+      "remove accompaniment and dense harmony",
+      "prefer open strings and compact three-finger hand positions"
+    ]
+  },
+  "musical": {
+    "meter": "4/4",
+    "tempoUnit": "quarter note",
+    "unitsPerQuarter": 1,
+    "defaultBpm": 92,
+    "bpmRange": [
+      55,
+      120
+    ]
+  },
+  "playback": {
+    "defaultInstrument": "guitar",
+    "instrumentOptions": [
+      "guitar",
+      "piano",
+      "both"
+    ],
+    "gatePercent": 86,
+    "webAudio": true,
+    "midiExport": true,
+    "sectionLooping": true,
+    "synchronizedHighlighting": true,
+    "salvageMode": true
+  },
+  "taxonomy": {
+    "genres": [
+      "video game music",
+      "soundtrack",
+      "ambient"
+    ],
+    "moods": [
+      "dreamy",
+      "celestial",
+      "nostalgic",
+      "gentle"
+    ],
+    "tags": [
+      "Majora's Mask",
+      "Zelda",
+      "Nintendo 64",
+      "astral",
+      "observatory",
+      "Koji Kondo",
+      "melody-only"
+    ],
+    "techniques": [
+      "single-note melody",
+      "position shifts",
+      "open strings"
+    ],
+    "learningGoals": [
+      "melody recognition",
+      "left-hand position awareness",
+      "timing",
+      "ear-guided recovery"
+    ]
+  },
+  "search": {
+    "aliases": [
+      "Astral Observatory Theme",
+      "Astronomical Observatory"
+    ],
+    "facets": {
+      "category": "video game music",
+      "era": "Modern",
+      "sourceMedium": "video game soundtrack",
+      "difficulty": "beginner",
+      "meter": "4/4",
+      "composer": "Koji Kondo",
+      "maxFret": 5,
+      "timingMethod": "VGLeadSheets tempo verified at quarter=92; event durations pending score/MIDI alignment",
+      "pinkyRequired": false,
+      "moods": [
+        "dreamy",
+        "celestial",
+        "nostalgic",
+        "gentle"
+      ],
+      "genres": [
+        "video game music",
+        "soundtrack",
+        "ambient"
+      ],
+      "tags": [
+        "Majora's Mask",
+        "Zelda",
+        "Nintendo 64",
+        "astral",
+        "observatory",
+        "Koji Kondo",
+        "melody-only"
+      ],
+      "instrumentOptions": [
+        "guitar",
+        "piano",
+        "both"
+      ],
+      "arrangementType": "melody-only",
+      "arrangedKey": null,
+      "noteConfidence": "medium",
+      "timingConfidence": "low"
+    },
+    "text": "astral observatory astral observatory koji kondo video game music modern video game soundtrack the legend of zelda: majora's mask beginner 4/4 practice grid astral observatory theme astronomical observatory video game music soundtrack ambient dreamy celestial nostalgic gentle majora's mask zelda nintendo 64 astral observatory koji kondo melody-only single-note melody position shifts open strings melody recognition left-hand position awareness timing ear-guided recovery"
+  },
+  "verification": {
+    "notes": {
+      "confidence": "medium"
+    },
+    "timing": {
+      "confidence": "low",
+      "method": "VGLeadSheets tempo verified at quarter=92; event durations still require bar-by-bar score/MIDI alignment"
+    },
+    "needsReview": true,
+    "notesAboutQuality": [
+      "The attached alternate HTML files were used as a visual design reference only; their note data was not trusted.",
+      "This is a simplified educational melody arrangement, not a complete score."
+    ],
+    "sourceAlignment": {
+      "status": "global-tempo-and-meter-verified-event-grid-pending",
+      "primaryCurrentWitness": {
+        "label": "VGLeadSheets — Astral Observatory",
+        "transcriber": "JohnStacy",
+        "composer": "Koji Kondo",
+        "meter": "4/4",
+        "tempo": "quarter = 92"
+      },
+      "independentMidiWitness": {
+        "provider": "VGMusic",
+        "sequencer": "John Harvey",
+        "providerMd5": "b5e690074322869d60955fb7ddd34809"
+      }
+    }
+  },
+  "sources": [
+    {
+      "label": "VGMusic — Astral Observatory MIDI metadata",
+      "url": "https://www.vgmusic.com/file/b5e690074322869d60955fb7ddd34809.html",
+      "kind": "secondary MIDI reference"
+    },
+    {
+      "label": "VGLeadSheets — Astral Observatory",
+      "url": "https://www.vgleadsheets.com/assets/sheets/Eb/The%20Legend%20of%20Zelda%20-%20Majora%27s%20Mask%20-%20Astral%20Observatory.pdf",
+      "kind": "secondary lead-sheet score reference",
+      "evidence": "4/4 meter and quarter-note tempo 92; melody/rhythm witness pending exact event alignment"
+    }
+  ],
+  "rights": {
+    "composition": "copyrighted game music",
+    "arrangement": "simplified educational transcription"
+  },
+  "presentation": {
+    "accent": "#5ad1ff",
+    "accentDark": "#5ad1ff",
+    "description": "A very forgiving reduction: opening star-climb, main motif, then the simple descending answer."
+  },
+  "sections": [
+    {
+      "id": "climb",
+      "name": "Opening star-climb",
+      "description": "The unmistakable ascending telescope-room gesture.",
+      "measures": [
+        {
+          "label": "Climb",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 3,
+              "midi": 58,
+              "position": "low",
+              "start": 0,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 0.5,
+              "duration": 0.5,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 1,
+              "duration": 0.5,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 1.5,
+              "duration": 0.5,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 1,
+              "midi": 65,
+              "position": "low",
+              "start": 2,
+              "duration": 0.5,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 2.5,
+              "duration": 0.5,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 4,
+              "midi": 68,
+              "position": "mid",
+              "start": 3,
+              "duration": 0.5,
+              "anchor": false
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 3.5,
+              "duration": 0.5,
+              "anchor": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motif",
+      "name": "Main motif",
+      "description": "The high-A-centered phrase. Very salvageable by ear.",
+      "measures": [
+        {
+          "label": "1",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 4,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "2",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 2,
+              "duration": 2,
+              "anchor": false
+            }
+          ]
+        },
+        {
+          "label": "3",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 4,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "4",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 2,
+              "duration": 2,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "5",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 2,
+              "duration": 2,
+              "anchor": false
+            }
+          ]
+        },
+        {
+          "label": "6",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 2,
+              "duration": 2,
+              "anchor": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "descent",
+      "name": "Floating answer",
+      "description": "The descending answer into the open high E.",
+      "measures": [
+        {
+          "label": "7",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 2,
+              "duration": 2,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "8",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 1,
+              "midi": 65,
+              "position": "low",
+              "start": 0,
+              "duration": 4,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "9",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 2,
+              "duration": 2,
+              "anchor": false
+            }
+          ]
+        },
+        {
+          "label": "10",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 1,
+              "midi": 65,
+              "position": "low",
+              "start": 0,
+              "duration": 2,
+              "anchor": true
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 1,
+              "midi": 65,
+              "position": "low",
+              "start": 2,
+              "duration": 2,
+              "anchor": false
+            }
+          ]
+        },
+        {
+          "label": "11",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 1,
+              "midi": 65,
+              "position": "low",
+              "start": 0,
+              "duration": 4,
+              "anchor": true
+            }
+          ]
+        },
+        {
+          "label": "12",
+          "duration": 4,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0,
+              "duration": 4,
+              "anchor": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "sections": 3,
+    "measuresOrPracticeGroups": 13,
+    "notes": 27,
+    "uniqueMidiPitches": 8,
+    "minFret": 0,
+    "maxFret": 5,
+    "openStringNotes": 2,
+    "anchorNotes": 17,
+    "durationUnits": 52,
+    "estimatedSecondsAtDefaultTempo": 33.9
+  }
+}

@@ -1,0 +1,1014 @@
+{
+  "$schema": "../song.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "genshin-main-theme",
+  "slug": "genshin-main-theme",
+  "identity": {
+    "title": "Genshin Impact Main Theme",
+    "displayTitle": "Genshin Impact — Main Theme",
+    "shortTitle": "Main Theme",
+    "composer": {
+      "name": "Yu-Peng Chen"
+    },
+    "aliases": [
+      "Genshin Main Theme",
+      "Genshin Impact Theme"
+    ],
+    "catalogue": null
+  },
+  "origin": {
+    "category": "video game music",
+    "era": "Modern",
+    "year": 2020,
+    "sourceMedium": "video game soundtrack",
+    "franchise": "Genshin Impact",
+    "originalKey": "D major",
+    "originalInstrumentation": "orchestral game soundtrack"
+  },
+  "arrangement": {
+    "name": "Beginner melodic spine",
+    "type": "melody-only",
+    "targetInstrument": "steel-string acoustic guitar",
+    "tuning": {
+      "name": "Standard tuning",
+      "strings": [
+        "E2",
+        "A2",
+        "D3",
+        "G3",
+        "B3",
+        "E4"
+      ]
+    },
+    "arrangedKey": "D major",
+    "difficulty": {
+      "label": "beginner",
+      "rating": 2,
+      "scale": 5
+    },
+    "fretRange": {
+      "min": 0,
+      "max": 8
+    },
+    "stringsUsed": [
+      "e",
+      "B",
+      "G"
+    ],
+    "handPositions": {
+      "low": {
+        "label": "Frets 1–3",
+        "frets": [
+          1,
+          3
+        ],
+        "color": "#4765ff"
+      },
+      "mid": {
+        "label": "Frets 3–5",
+        "frets": [
+          3,
+          5
+        ],
+        "color": "#1fa874"
+      },
+      "upper": {
+        "label": "Frets 6–8",
+        "frets": [
+          6,
+          8
+        ],
+        "color": "#ad6ce7"
+      },
+      "high": {
+        "label": "Frets 8–10",
+        "frets": [
+          8,
+          10
+        ],
+        "color": "#e0704f"
+      },
+      "open": {
+        "label": "Open string",
+        "frets": [
+          0,
+          0
+        ],
+        "color": "#d8dee9"
+      }
+    },
+    "pinkyRequired": false,
+    "simplificationGoals": [
+      "preserve the recognizable melodic contour",
+      "prioritize anchor notes that let the ear recover the tune",
+      "remove accompaniment and dense harmony",
+      "prefer open strings and compact three-finger hand positions"
+    ]
+  },
+  "musical": {
+    "meter": "3/4",
+    "tempoUnit": "quarter-note reference",
+    "unitsPerQuarter": 1,
+    "defaultBpm": 80,
+    "bpmRange": [
+      45,
+      115
+    ]
+  },
+  "playback": {
+    "defaultInstrument": "guitar",
+    "instrumentOptions": [
+      "guitar",
+      "piano",
+      "both"
+    ],
+    "gatePercent": 86,
+    "webAudio": true,
+    "midiExport": true,
+    "sectionLooping": true,
+    "synchronizedHighlighting": true,
+    "salvageMode": true
+  },
+  "taxonomy": {
+    "genres": [
+      "video game music",
+      "orchestral soundtrack",
+      "fantasy"
+    ],
+    "moods": [
+      "pastoral",
+      "open",
+      "hopeful",
+      "wistful",
+      "adventurous"
+    ],
+    "tags": [
+      "Genshin Impact",
+      "HOYO-MiX",
+      "Yu-Peng Chen",
+      "main theme",
+      "Mondstadt",
+      "open-world",
+      "melody-only"
+    ],
+    "techniques": [
+      "single-note melody",
+      "position shifts",
+      "open strings"
+    ],
+    "learningGoals": [
+      "melody recognition",
+      "left-hand position awareness",
+      "timing",
+      "ear-guided recovery"
+    ]
+  },
+  "search": {
+    "aliases": [
+      "Genshin Main Theme",
+      "Genshin Impact Theme"
+    ],
+    "facets": {
+      "category": "video game music",
+      "era": "Modern",
+      "sourceMedium": "video game soundtrack",
+      "difficulty": "beginner",
+      "meter": "3/4",
+      "composer": "Yu-Peng Chen",
+      "maxFret": 8,
+      "timingMethod": "secondary timestamp transcription normalized at quarter=80; stored group durations reconstruct source milliseconds exactly; official/licensed score alignment pending",
+      "pinkyRequired": false,
+      "moods": [
+        "pastoral",
+        "open",
+        "hopeful",
+        "wistful",
+        "adventurous"
+      ],
+      "genres": [
+        "video game music",
+        "orchestral soundtrack",
+        "fantasy"
+      ],
+      "tags": [
+        "Genshin Impact",
+        "HOYO-MiX",
+        "Yu-Peng Chen",
+        "main theme",
+        "Mondstadt",
+        "open-world",
+        "melody-only"
+      ],
+      "instrumentOptions": [
+        "guitar",
+        "piano",
+        "both"
+      ],
+      "arrangementType": "melody-only",
+      "arrangedKey": "D major",
+      "noteConfidence": "medium",
+      "timingConfidence": "medium"
+    },
+    "text": "genshin impact main theme genshin impact — main theme yu-peng chen video game music modern video game soundtrack genshin impact beginner 3-beat source-derived phrasing genshin main theme genshin impact theme video game music orchestral soundtrack fantasy pastoral open hopeful wistful adventurous genshin impact hoyo-mix yu-peng chen main theme mondstadt open-world melody-only single-note melody position shifts open strings melody recognition left-hand position awareness timing ear-guided recovery"
+  },
+  "verification": {
+    "notes": {
+      "confidence": "medium",
+      "method": "current guitar melody remains a simplified transcription; official creator evidence establishes a discrete main melody, but event-by-event symbolic alignment is still pending"
+    },
+    "timing": {
+      "confidence": "medium",
+      "method": "timestamp-derived attack timing from the original secondary transcription, normalized at quarter=80; this reproduces stored source durationMs, but 80 is not claimed as an official metronome mark"
+    },
+    "needsReview": true,
+    "notesAboutQuality": [
+      "The attached alternate HTML files were used as a visual design reference only; their note data was not trusted.",
+      "This is a simplified educational melody arrangement, not a complete score."
+    ],
+    "sourceAlignment": {
+      "status": "timestamp-reconstruction-verified-symbolic-note-alignment-pending",
+      "normalizationBpm": 80,
+      "timingGroupsChecked": 13,
+      "maximumGroupDurationReconstructionErrorSeconds": 2.5e-7,
+      "interpretation": "event-grid units were derived from timestamp seconds using 80 quarter-note BPM; changing defaultBpm without rescaling events would corrupt those timings",
+      "corroboratingTempoEvidence": [
+        "Musicnotes KimBo Signature Artist arrangement: D major, quarter=82",
+        "independent secondary full-score transcription: 3/4, quarter=80"
+      ],
+      "creatorEvidence": "HoYoverse developer account describes V0 as right-hand piano performing the main-theme melody before harmony was added."
+    }
+  },
+  "sources": [
+    {
+      "label": "Genshin Impact official OST release",
+      "url": "https://www.hoyolab.com/article/13552",
+      "kind": "official soundtrack metadata"
+    },
+    {
+      "label": "Timestamped melody transcription used for practice timing",
+      "url": "https://www.scribd.com/document/638180113/Genshin-Impact-Main-Theme-OST-Genshin-Impact-by-DreamFyre",
+      "kind": "secondary transcription"
+    },
+    {
+      "label": "HoYoverse — Developer Insight #3: Behind the Music of Genshin Impact",
+      "url": "https://genshin.hoyoverse.com/en/news/detail/5000",
+      "kind": "creator/developer statement",
+      "evidence": "V0 solo-piano right hand performed the main-theme melody before harmony was added"
+    },
+    {
+      "label": "Musicnotes — KimBo Signature Artist Genshin Impact Main Theme",
+      "url": "https://www.musicnotes.com/sheetmusic/kimbo/genshin-impact-main-theme/MN0223117",
+      "kind": "licensed secondary arrangement tied to original recording",
+      "evidence": "D major; quarter=82 corroborative tempo evidence"
+    }
+  ],
+  "rights": {
+    "composition": "copyrighted game music",
+    "arrangement": "simplified educational transcription"
+  },
+  "presentation": {
+    "accent": "#7ee7c4",
+    "accentDark": "#7ee7c4",
+    "description": "A source-timed melodic spine that keeps the opening hook and lift while stripping the orchestration."
+  },
+  "sections": [
+    {
+      "id": "hook",
+      "name": "Main hook",
+      "description": "The exposed opening melody with source-derived attack spacing.",
+      "measures": [
+        {
+          "label": "1",
+          "duration": 2.569333,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "midi": 55,
+              "position": "open",
+              "start": 0,
+              "duration": 0.733627,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 0.894667,
+              "duration": 1.373227,
+              "anchor": true,
+              "sourceOnsetMs": 671
+            }
+          ],
+          "source": {
+            "durationMs": 1927
+          }
+        },
+        {
+          "label": "2",
+          "duration": 2.162667,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 0,
+              "duration": 0.356427,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0.434667,
+              "duration": 0.372827,
+              "anchor": false,
+              "sourceOnsetMs": 326
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 0.889333,
+              "duration": 1.044133,
+              "anchor": true,
+              "sourceOnsetMs": 667
+            }
+          ],
+          "source": {
+            "durationMs": 1622
+          }
+        },
+        {
+          "label": "3",
+          "duration": 2.994667,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "low",
+              "start": 0,
+              "duration": 0.148693,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 0.181333,
+              "duration": 0.240533,
+              "anchor": false,
+              "sourceOnsetMs": 136
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0.474667,
+              "duration": 0.35752,
+              "anchor": true,
+              "sourceOnsetMs": 356
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 0.910667,
+              "duration": 0.3444,
+              "anchor": false,
+              "sourceOnsetMs": 683
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 1.330667,
+              "duration": 1.36448,
+              "anchor": true,
+              "sourceOnsetMs": 998
+            }
+          ],
+          "source": {
+            "durationMs": 2246
+          }
+        },
+        {
+          "label": "4",
+          "duration": 2.777333,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 0,
+              "duration": 0.39032,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 0.476,
+              "duration": 0.36736,
+              "anchor": false,
+              "sourceOnsetMs": 357
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 0.924,
+              "duration": 0.76096,
+              "anchor": true,
+              "sourceOnsetMs": 693
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 2,
+              "midi": 57,
+              "position": "low",
+              "start": 1.852,
+              "duration": 0.758773,
+              "anchor": true,
+              "sourceOnsetMs": 1389
+            }
+          ],
+          "source": {
+            "durationMs": 2083
+          }
+        }
+      ]
+    },
+    {
+      "id": "resolution",
+      "name": "Hook resolution",
+      "description": "The gentle descending connector and open-string arrival.",
+      "measures": [
+        {
+          "label": "5",
+          "duration": 2.662667,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 2,
+              "midi": 57,
+              "position": "low",
+              "start": 0,
+              "duration": 0.38704,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 0,
+              "midi": 59,
+              "position": "open",
+              "start": 0.472,
+              "duration": 0.378293,
+              "anchor": false,
+              "sourceOnsetMs": 354
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 0.933333,
+              "duration": 1.418053,
+              "anchor": true,
+              "sourceOnsetMs": 700
+            }
+          ],
+          "source": {
+            "durationMs": 1997
+          }
+        },
+        {
+          "label": "6",
+          "duration": 3.184,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 0,
+              "duration": 0.37064,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 0.452,
+              "duration": 0.371733,
+              "anchor": false,
+              "sourceOnsetMs": 339
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 0,
+              "midi": 59,
+              "position": "open",
+              "start": 0.905333,
+              "duration": 0.76096,
+              "anchor": false,
+              "sourceOnsetMs": 679
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 2,
+              "midi": 57,
+              "position": "low",
+              "start": 1.833333,
+              "duration": 1.107547,
+              "anchor": true,
+              "sourceOnsetMs": 1375
+            }
+          ],
+          "source": {
+            "durationMs": 2388
+          }
+        },
+        {
+          "label": "7",
+          "duration": 3.478667,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "midi": 55,
+              "position": "open",
+              "start": 0,
+              "duration": 0.399067,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 2,
+              "midi": 57,
+              "position": "low",
+              "start": 0.486667,
+              "duration": 0.81344,
+              "anchor": false,
+              "sourceOnsetMs": 365
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 1.478667,
+              "duration": 1.64,
+              "anchor": true,
+              "sourceOnsetMs": 1109
+            }
+          ],
+          "source": {
+            "durationMs": 2609
+          }
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "name": "Lift and higher answer",
+      "description": "The rising second half, including the upper-position peak.",
+      "measures": [
+        {
+          "label": "8",
+          "duration": 2.5,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0,
+              "duration": 0.362987,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 0.442667,
+              "duration": 0.31488,
+              "anchor": false,
+              "sourceOnsetMs": 332
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 0.826667,
+              "duration": 1.372133,
+              "anchor": true,
+              "sourceOnsetMs": 620
+            }
+          ],
+          "source": {
+            "durationMs": 1875
+          }
+        },
+        {
+          "label": "9",
+          "duration": 4.566667,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 0,
+              "duration": 0.34768,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 5,
+              "midi": 69,
+              "position": "mid",
+              "start": 0.424,
+              "duration": 0.381573,
+              "anchor": true,
+              "sourceOnsetMs": 318
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 0.889333,
+              "duration": 0.722693,
+              "anchor": false,
+              "sourceOnsetMs": 667
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 1.770667,
+              "duration": 0.772987,
+              "anchor": true,
+              "sourceOnsetMs": 1328
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 2.713333,
+              "duration": 1.519733,
+              "anchor": true,
+              "sourceOnsetMs": 2035
+            }
+          ],
+          "source": {
+            "durationMs": 3425
+          }
+        },
+        {
+          "label": "10",
+          "duration": 2.533333,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0,
+              "duration": 0.76096,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 7,
+              "midi": 71,
+              "position": "upper",
+              "start": 0.928,
+              "duration": 0.772987,
+              "anchor": true,
+              "sourceOnsetMs": 696
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 1.870667,
+              "duration": 0.543387,
+              "anchor": true,
+              "sourceOnsetMs": 1403
+            }
+          ],
+          "source": {
+            "durationMs": 1900
+          }
+        },
+        {
+          "label": "11",
+          "duration": 3.810667,
+          "events": [
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 3,
+              "midi": 67,
+              "position": "mid",
+              "start": 0,
+              "duration": 0.106667,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 2,
+              "midi": 66,
+              "position": "low",
+              "start": 0.112,
+              "duration": 0.168373,
+              "anchor": false,
+              "sourceOnsetMs": 84
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 0.317333,
+              "duration": 0.739093,
+              "anchor": false,
+              "sourceOnsetMs": 238
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 1.218667,
+              "duration": 0.72816,
+              "anchor": false,
+              "sourceOnsetMs": 914
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 2.106667,
+              "duration": 1.39728,
+              "anchor": true,
+              "sourceOnsetMs": 1580
+            }
+          ],
+          "source": {
+            "durationMs": 2858
+          }
+        },
+        {
+          "label": "12",
+          "duration": 3.082667,
+          "events": [
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 3,
+              "midi": 62,
+              "position": "low",
+              "start": 0,
+              "duration": 0.356427,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 0.434667,
+              "duration": 0.369547,
+              "anchor": false,
+              "sourceOnsetMs": 326
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 0,
+              "midi": 59,
+              "position": "open",
+              "start": 0.885333,
+              "duration": 1.055067,
+              "anchor": false,
+              "sourceOnsetMs": 664
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 1,
+              "midi": 60,
+              "position": "low",
+              "start": 2.172,
+              "duration": 0.148693,
+              "anchor": false,
+              "sourceOnsetMs": 1629
+            },
+            {
+              "type": "note",
+              "string": "B",
+              "stringIndex": 1,
+              "fret": 0,
+              "midi": 59,
+              "position": "open",
+              "start": 2.353333,
+              "duration": 0.23616,
+              "anchor": false,
+              "sourceOnsetMs": 1765
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 2,
+              "midi": 57,
+              "position": "low",
+              "start": 2.641333,
+              "duration": 0.361893,
+              "anchor": true,
+              "sourceOnsetMs": 1981
+            }
+          ],
+          "source": {
+            "durationMs": 2312
+          }
+        },
+        {
+          "label": "13",
+          "duration": 3.025333,
+          "events": [
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 0,
+              "midi": 55,
+              "position": "open",
+              "start": 0,
+              "duration": 0.39032,
+              "anchor": true,
+              "sourceOnsetMs": 0
+            },
+            {
+              "type": "note",
+              "string": "G",
+              "stringIndex": 2,
+              "fret": 2,
+              "midi": 57,
+              "position": "low",
+              "start": 0.476,
+              "duration": 0.778453,
+              "anchor": false,
+              "sourceOnsetMs": 357
+            },
+            {
+              "type": "note",
+              "string": "e",
+              "stringIndex": 0,
+              "fret": 0,
+              "midi": 64,
+              "position": "open",
+              "start": 1.425333,
+              "duration": 1.312,
+              "anchor": true,
+              "sourceOnsetMs": 1069
+            }
+          ],
+          "source": {
+            "durationMs": 2269
+          }
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "sections": 3,
+    "measuresOrPracticeGroups": 13,
+    "notes": 49,
+    "uniqueMidiPitches": 10,
+    "minFret": 0,
+    "maxFret": 7,
+    "openStringNotes": 17,
+    "anchorNotes": 31,
+    "durationUnits": 39.348,
+    "estimatedSecondsAtDefaultTempo": 29.5
+  }
+}
